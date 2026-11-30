@@ -1,875 +1,383 @@
-381 músicas encontradas nos nomes dos arquivos.
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[1/381] nao_achei Ciclo Perfeito Henrique Mendonça - Suguru Geto
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[2/381] nao_achei Invisível Henrique Mendonça - Fushiguro Toji
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[3/381] nao_achei (REMIX) Style Rengoku (Demon Slayer) Pilar Da Chama TrapHits
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[4/381] nao_achei 7.7.7 Rafão Hakari (Jujutsu Kaisen) - Rafão Music
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[5/381] nao_achei A Canção do Sol Henrique Mendonça - Yoriichi
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[6/381] nao_achei ADRENALINA - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[7/381] nao_achei AGONIA Springtrap William Afton - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[8/381] nao_achei AKUMA NO MI - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[9/381] nao_achei ALÉM DAS MURALHAS 7 Minutoz - Armin
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[10/381] nao_achei ASTA - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[11/381] nao_achei AVADA KEDAVRA - Lucas A.R.T.
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[12/381] nao_achei Ado Ado Ado (De4dpool) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[13/381] nao_achei Aladdin - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[14/381] nao_achei Alma de Piche - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[15/381] nao_achei Amaldiçoado a Viver (Belzebu) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[16/381] nao_achei Amor (Yuta Okkotsu) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[17/381] nao_achei Amores de Uma Demônia - LKZ na Voz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[18/381] nao_achei Anjo Caído ft. Lucas A.R.T - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[19/381] nao_achei Anoitecer Cruel - Blxck
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[20/381] nao_achei Anomalia - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[21/381] nao_achei Armin ALÉM DAS MURALHAS - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[22/381] nao_achei Asta, 5 Folhas - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[23/381] nao_achei BASTARD X PXG - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[24/381] nao_achei BERSERKER - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[25/381] nao_achei BLUE ft.@TakaB - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[26/381] nao_achei Bastard München - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[27/381] nao_achei Batman - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[28/381] nao_achei Beelzebub, Moscas - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[29/381] nao_achei Ben 10, ØMNITRIX - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[30/381] nao_achei Billy Bruto, Brutalmente - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[31/381] nao_achei Blue Lock Cypher - ÉoDan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[32/381] nao_achei Brincadeira - Raphyx
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[33/381] nao_achei CAIXÃO DE AREIA VERSÃO METAL - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[34/381] nao_achei CHAPÉU DE PALHA NERD HITS - Rap do Luffy
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[35/381] nao_achei CIRCO DOS HORRORES 2 NERD HITS - Rap do Coringa, Arlequina, 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[36/381] nao_achei CIRCO DOS HORRORES 3 Coringa, Batman Que Ri, Buggy, Caim, Ci
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[37/381] nao_achei CJ, San Andreas - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[38/381] nao_achei COPIEI GERAL (feat. Pietro Mistic) - Stuty - Topic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[39/381] nao_achei CORINGA E ARLEQUINA ft. Amanda Areia e Anny - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[40/381] nao_achei Caminho do Poder (Vilões) - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[41/381] nao_achei Caminhos Opostos (Gojo e Geto) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[42/381] nao_achei Campeã de Sinnoh - Mistery
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[43/381] nao_achei Campeões Caminho da Vitória - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[44/381] nao_achei Caos & Harmonia (Módulo) - Kaito Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[45/381] nao_achei Capitão Pátria O QUE EU QUISER - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[46/381] nao_achei Castelo Infinito 2 - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[47/381] nao_achei Cataclismo Official Music Video - Slow GM
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[48/381] nao_achei Cemitério - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[49/381] nao_achei Chapéu De Palha - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[50/381] nao_achei Chihiro Rokuhira, Espadas, Magias & Vingança - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[51/381] nao_achei Church - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[52/381] nao_achei Cicatriz - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[53/381] nao_achei Cicatrizes Official Music Video - Slow GM Ft. Lucas A.R.T.
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[54/381] nao_achei Ciclo de Devoção Novatroop Douma (Demon Slayer) - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[55/381] nao_achei Consume (feat. Goon Des Garcons) - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[56/381] nao_achei Conto De Um Ninja Destemido - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[57/381] nao_achei Coração Sujo - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[58/381] nao_achei Coroado - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[59/381] nao_achei Corpo Perfeito - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[60/381] nao_achei Crepúsculo Henrique Mendonça - Akaza
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[61/381] nao_achei Crocodile, Rei do Deserto - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[62/381] nao_achei Cypher Sequência Liga da Justiça - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[63/381] nao_achei DAVY D. JONES - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[64/381] nao_achei DIABINHO - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[65/381] nao_achei DO PARAÍSO AO INFERNO NERD HITS - Rudo Surebrec
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[66/381] nao_achei Da Dan - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[67/381] nao_achei Dan SEQUÊNCIA DO - ARANHA Feat. Cavalheiro
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[68/381] nao_achei Deadpool e Wolverine BALAS E GARRAS - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[69/381] nao_achei Death Note - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[70/381] nao_achei Depois do Fim (Frieren e Himmel) - JRP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[71/381] nao_achei Dio Brando, Za Warudo - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[72/381] nao_achei Divina Facínora - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[73/381] nao_achei Doflamingo, Por Um Fio - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[74/381] nao_achei Ego Superior (Vegeta) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[75/381] nao_achei Egoísta - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[76/381] nao_achei Ekko, Tempo - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[77/381] nao_achei Eletricidade (Hajime Kashimo) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[78/381] nao_achei Engrenagem - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[79/381] nao_achei Eren AO SOM DO ESTRONDO - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[80/381] nao_achei Eren, Fim da Humanidade - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[81/381] nao_achei Escolhas (Kaneki e Rize) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[82/381] nao_achei Escuridão Deku Dark (Boku no Hero) Kaito - Kaito
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[83/381] nao_achei Essência do Caos Novatroop Mahito (Jujutsu Kaisen) - Novatro
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[84/381] nao_achei Eu Sou Perfeito - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[85/381] nao_achei Exterminador Descolado - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[86/381] nao_achei Extravagante (Uzui Tengen) - Basara
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[87/381] nao_achei Extravagante e Descolado Uzui Tengen - geek mafia
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[88/381] nao_achei Fallen Hope - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[89/381] nao_achei Feiticeiro Imortal (Hakari) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[90/381] nao_achei Feridas e Sangue - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[91/381] nao_achei Flash de Luz - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[92/381] nao_achei Flow Natalino (feat. Aklipe44, LinoMC & TcheloBeats) - Lil C
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[93/381] nao_achei Flow Natalino 2 (feat. LinoMC & PMM) - Lil Chainz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[94/381] nao_achei Fome de Oni (Genya) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[95/381] nao_achei Fracos Sem Noção - ÉoDan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[96/381] nao_achei Frankenstein Parte por Parte - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[97/381] nao_achei Frias Emoções - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[98/381] nao_achei Friends - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[99/381] nao_achei Fukuma Mizushi (Sukuna) - ALBK
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[100/381] nao_achei Funtime - Mistery
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[101/381] nao_achei Fushiguro Toji Zero Energia - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[102/381] nao_achei Gangplank Rei dos Ladrões - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[103/381] nao_achei Garou Cósmico, Cosmic - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[104/381] nao_achei Gato de Schrödinger (Chronoverso) - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[105/381] nao_achei Gear 5 (Luffy) - Basara
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[106/381] nao_achei Genya, Mira Do Caçador - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[107/381] nao_achei Gilgamesh, Portões Da Babilônia - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[108/381] nao_achei Gosto Do Mal - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[109/381] nao_achei Guerra - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[110/381] nao_achei Guts, Berserk - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[111/381] nao_achei Guts, Perdi Tudo - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[112/381] nao_achei Guzma Segundo Lugar - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[113/381] nao_achei HOLLOW - Pedro Alvez
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[114/381] nao_achei Hakari Cara de Sorte - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[115/381] nao_achei Hantengu, Lua Superior Quatro - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[116/381] nao_achei Hashira do Vento - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[117/381] nao_achei Hashiras x Kokushibou, Castelo Infinito - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[118/381] nao_achei Heisenberg - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[119/381] nao_achei Hekireki Issen - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[120/381] nao_achei Hinokami Kagura - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[121/381] nao_achei Hipnose - Wendlly
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[122/381] nao_achei Hisoka Bungee Gum - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[123/381] nao_achei IMPERADOR - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[124/381] nao_achei IMPERADØR Michael Kaiser - LHz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[125/381] nao_achei IRREFREÁVEL - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[126/381] nao_achei ITADORI - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[127/381] nao_achei Ichigo, Zangetsu - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[128/381] nao_achei Impacto ft. @EoDanOficial , @blxckoficial & @KaitoOFC - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[129/381] nao_achei Impostor - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[130/381] nao_achei Incrível - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[131/381] nao_achei Inevitável Destino - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[132/381] nao_achei Inferno de Gelo - BLXCK
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[133/381] nao_achei Inquebrável - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[134/381] nao_achei Into It - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[135/381] nao_achei Inveja - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[136/381] nao_achei Invincible ft. Lucas ART - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[137/381] nao_achei Itadori & Todo, My Brother - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[138/381] nao_achei Ivou - Alma Suja Andrew Graves
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[139/381] nao_achei JAPÃO X FRANÇA - Kaito Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[140/381] nao_achei JUDAS - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[141/381] nao_achei Jujutsu Cypher - ÉoDan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[142/381] nao_achei Kaguya - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[143/381] nao_achei Kaneki, FAMINTØ - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[144/381] nao_achei Kaneki, Faminto - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[145/381] nao_achei Katakuri, Doce Visão Do Futuro - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[146/381] nao_achei Kawaki Uzumaki, Karma - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[147/381] nao_achei Kenjaku, Corpo Morto - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[148/381] nao_achei Krl, Cade Meu Pa - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[149/381] nao_achei Laços de Redenção - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[150/381] nao_achei Laços de Sangue - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[151/381] nao_achei Laços de Sangue - Shiny sz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[152/381] nao_achei Laços de Vingança - Henrique Mendonça
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[153/381] nao_achei Lenda Sayajin (Bardock) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[154/381] nao_achei Linhagem Profana - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[155/381] nao_achei Lua Superior Três - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[156/381] nao_achei Luas Superiores VS. Hashiras - Yondax
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[157/381] nao_achei Luffy Gear 5 Joyboy - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[158/381] nao_achei MADE IN HEAVEN - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[159/381] nao_achei MAHITO ft. Small - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[160/381] nao_achei ME TORNEI UM DEUS VERSÃO METAL - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[161/381] nao_achei MEMÓRIAS ft. Anny - Blxck
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[162/381] nao_achei Magia do Punho (Mash) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[163/381] nao_achei Mahito Transfiguração Inerte - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[164/381] nao_achei Mahoraga Novatroop Megumi Fushiguro (Jujutsu Kaisen) - Novat
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[165/381] nao_achei Mahoraga - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[166/381] nao_achei Maldição do Ódio (Sasuke Uchiha) 7 Minutoz x Crowley VERSÃO 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[167/381] nao_achei Malevolente (Sukuna) - ishida
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[168/381] nao_achei Marineford - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[169/381] nao_achei Mas Que Ironia Official Music Video - Slow GM
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[170/381] nao_achei Medo (Fantasmático) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[171/381] nao_achei Melodia do Massacre - Mistery
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[172/381] nao_achei Metavisão - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[173/381] nao_achei MINHA DOR NERD HITS - Rap do Nagato
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[174/381] nao_achei MURALHAS - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[175/381] nao_achei MVP (Blue Lock) Basara ft. Gabriel Rodrigues, MHRAP, Tauz an
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[176/381] nao_achei Monarca Das Sombras - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[177/381] nao_achei Monster (Naruto, Tokyo Ghoul, Bleach) Tauz Vevo - Card Tauz 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[178/381] nao_achei Monstro Copiador Eun Han - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[179/381] nao_achei Morto Vivo - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[180/381] nao_achei Musashi Miyamoto, Caminho Da Alma - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[181/381] nao_achei Musashi Miyamoto, Caminho Da Morte - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[182/381] nao_achei Muzan, Impronunciável - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[183/381] nao_achei Mágico Assassino (Hisoka) - Enygma Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[184/381] nao_achei Mágoas - Sinks Oficial - Topic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[185/381] nao_achei Máskara, Máscara - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[186/381] nao_achei N Rei de Unova - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[187/381] nao_achei NEW GEN - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[188/381] nao_achei NIDHOGG - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[189/381] nao_achei NOZARASHI - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[190/381] nao_achei NUNCA FOI AMOR ft. @jrp - Felícia Rock
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[191/381] nao_achei Neji & Rock Lee - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[192/381] nao_achei Neko and Anipool Neko ft. 7MZ, Enygma, 99 and AniRap - Every
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[193/381] nao_achei Nikola Tesla Conhecimento - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[194/381] nao_achei Nostalgia Official Music Video - Slow GM Ft. Pedro Alvez
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[195/381] nao_achei Novo herói (Bastard x Pxg) - Kaito Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[196/381] nao_achei Não Posso Parar - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[197/381] nao_achei O DOBRO OU NADA - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[198/381] nao_achei O NINJA MAIS FORTE VERSÃO METAL - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[199/381] nao_achei O One Piece Existe! Barba Branca (One Piece) Enygma - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[200/381] nao_achei O PODER DA MINHA IRA 3 Guts, Sukuna e Eren - 7 Minutoz e Ani
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[201/381] nao_achei O PRIMEIRO HOKAGE VERSÃO METAL - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[202/381] nao_achei O SÉTIMO HOKAGE NERD HITS - Rap do Naruto
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[203/381] nao_achei OLD ROAD - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[204/381] nao_achei OLHEM PRO CÉU NERD HITS - Rap do Omni Man
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[205/381] nao_achei Olhos Vazios - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[206/381] nao_achei Omnitrix's - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[207/381] nao_achei Orgulho - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[208/381] nao_achei Os Mais Brabos De Konoha (feat. 7 MinutoZ) - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[209/381] nao_achei Overdose (Kaleb) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[210/381] nao_achei P.X.G - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[211/381] nao_achei PAPOCO DE 40TÃO - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[212/381] nao_achei PIRATA - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[213/381] nao_achei PODER DA MINHA IRA 2 (Broly, Kyuubi e Levi) 7 Minutoz x Crow
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[214/381] nao_achei PRA TROPA DE EXPLORAÇÃO (feat. ZZZ Beats) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[215/381] nao_achei PROTAGONISTAS - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[216/381] nao_achei Padrinhos Magicos Conto de Fadas - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[217/381] nao_achei Pai da Humanidade (Adão) - Enygma Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[218/381] nao_achei Paradise - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[219/381] nao_achei Parceria Formada (Noah e Kaleb) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[220/381] nao_achei Pecado Do Orgulho - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[221/381] nao_achei Perfeição - BLXCK
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[222/381] nao_achei Pesadelo - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[223/381] nao_achei Pilar das Chamas - Enygma Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[224/381] nao_achei Plano Perfeito - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[225/381] nao_achei Presságio de Destruição - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[226/381] nao_achei Primitivo (Carnitrix) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[227/381] nao_achei Puro Amor Infinito - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[228/381] nao_achei PÉROLA - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[229/381] nao_achei Qin Shi Huang, China - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[230/381] nao_achei Quinta Marcha M4rkim - Luffy
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[231/381] nao_achei RADIOACTIVE - Lucas A.R.T.
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[232/381] nao_achei RAGNAROK - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[233/381] nao_achei RANDANDAN ! Okabe - Denji
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[234/381] nao_achei Ragnarok - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[235/381] nao_achei Raios e Trovôes (Zenitsu vs Kaigaku) - Kaito Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[236/381] nao_achei Rap Da Akatsuki Os Ninjas Mais Procurados Do Mundo (Nerd Hit
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[237/381] nao_achei Rap Do Boruto Filho de Um Hokage (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[238/381] nao_achei Rap Do L O Maior Detetive (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[239/381] nao_achei Rap do Crocodile O Deserto Será Seu Cemitério (Nerd Hits) - 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[240/381] nao_achei Rap do Denji O Maldito Demônio da Motosserra (Nerd Hits) - 7
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[241/381] nao_achei Rap do Doflamingo Um Rei (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[242/381] nao_achei Rap do Draken Cuidado com o Dragão - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[243/381] nao_achei Rap do Hidan Vai Começar o Ritual (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[244/381] nao_achei Rap do Itachi Essa Dor Que Causei... (NERD HITS) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[245/381] nao_achei Rap do Itadori Yuji e Sukuna Receptáculo do Rei das Maldiçõe
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[246/381] nao_achei Rap do Killua Meu Nome Começa com Kill (Nerd Hits) - 7 Minut
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[247/381] nao_achei Rap do Kisame Uma Bijuu Sem Cauda (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[248/381] nao_achei Rap do Kratos Eu Sou um Deus (NERD HITS) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[249/381] nao_achei Rap do Kratos e Atreus Nós Somos Deuses (Nerd Hits) - 7 Minu
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[250/381] nao_achei Rap do Law Cirurgião da Morte (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[251/381] nao_achei Rap do Maito Gai O Ninja Mais Forte (NERD HITS) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[252/381] nao_achei Rap do Mikey O Invencível (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[253/381] nao_achei Rap do Minato e Naruto A Canção de Pai e Filho (Nerd Hits) -
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[254/381] nao_achei Rap do Naruto e Kurama Nosso Adeus... (Nerd Hits) - 7 Minuto
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[255/381] nao_achei Rap do Omni-Man Olhem pro Céu (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[256/381] nao_achei Rap do Rock Lee A Força da Motivação (NERD HITS) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[257/381] nao_achei Rap do Sanji Apenas um Trago (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[258/381] nao_achei Rap do Sasori Manipulando Marionetes (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[259/381] nao_achei Rap do Sasuke e Itachi A Canção dos Renegados (Nerd Hits) - 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[260/381] nao_achei REI DO SANGUE - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[261/381] nao_achei Rap do Sharingan Cuidado com os Meus Olhos (Nerd Hits) - 7 M
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[262/381] nao_achei Rap do Shisui Meu Sacrifício (NERD HITS) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[263/381] nao_achei Rap do Takemichi Lágrimas e Sangue (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[264/381] nao_achei Rap do Tanjiro, Zenitsu e Inosuke Noite de Caça - LexClash
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[265/381] nao_achei Rap do Zetsu Branco e Preto (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[266/381] nao_achei Rap do Zoro O Maior Espadachim do Mundo (Nerd Hits) - 7 Minu
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[267/381] nao_achei Rap do Zoro O Melhor Espadachim - Enygma Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[268/381] nao_achei Rap dos Hokages A Vontade do Fogo (Nerd Hits) - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[269/381] nao_achei Rap dos Homens-Aranha Nem Todo Mundo Nasce Herói (Nerd Hits)
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[270/381] nao_achei Rei Gelado Me sinto Frio - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[271/381] nao_achei Rei dos Piratas Luffy (One Piece) Enygma 98 - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[272/381] nao_achei Ritmo do Amor (feat. Karshow) - Wendlly
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[273/381] nao_achei Ruína Dos Deuses - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[274/381] nao_achei SATORU GOJO ft. Henrique Mendonça - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[275/381] nao_achei SE EU TE PEDIR - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[276/381] nao_achei SE EU TE PEDIR PRA FICAR - LRD
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[277/381] nao_achei SEQUÊNCIA DE SONIC Feat. MHRap & Jounin - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[278/381] nao_achei SEQUÊNCIA DO DEADPOOL Feat. Gabriel Rodrigues - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[279/381] nao_achei SEQUÊNCIA DO GTA - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[280/381] nao_achei SEQUÊNCIA DO MARIO - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[281/381] nao_achei SEQUÊNCIA DO MOTOQUEIRO FANTASMA - Dan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[282/381] nao_achei SLØW (Julian Loki) - Basara
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[283/381] nao_achei SOL - BLXCK
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[284/381] nao_achei SOU DEUS Capitão Pátria - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[285/381] nao_achei SUGURU GETO ft. Onni - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[286/381] nao_achei SUKUNA - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[287/381] nao_achei SWIM - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[288/381] nao_achei Sangue Hanma - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[289/381] nao_achei Santuário - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[290/381] nao_achei Santuário Malevolente - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[291/381] nao_achei Satoru Gojo VS. Sukuna ÚLTIMO DUELO - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[292/381] nao_achei Satoru Gojo, Infinito - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[293/381] nao_achei Saúdem o Rei Doflamingo (One Piece) Enygma - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[294/381] nao_achei Señor Pink Amor & Mentiras - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[295/381] nao_achei Shinjuku 1 - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[296/381] nao_achei Simulacro Perfeito Novatroop Kenjaku (Jujutsu Kaisen) - Nova
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[297/381] nao_achei Sinks Feat. Anny & Theuz - Mágoas
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[298/381] nao_achei Sinks feat. Nikmouu - Noite Superior
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[299/381] nao_achei Slow Down - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[300/381] nao_achei Sob o Luar Novatroop Kokushibo (Demon Slayer) - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[301/381] nao_achei Sol & Lua (Kokushibo & Yoriichi) - Basara
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[302/381] nao_achei Sombras Novatroop Sung Jin Woo (Solo Leveling) - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[303/381] nao_achei Style Kokushibo Lua Superior 1 (Demon Slayer) - SecondTime
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[304/381] nao_achei Style Kokushibo - SecondTime
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[305/381] nao_achei Sua Partida - Novatroop
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[306/381] nao_achei Suguru Geto Uzumaki - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[307/381] nao_achei Suguru Geto, Espiral - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[308/381] nao_achei Suiton - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[309/381] nao_achei Super-Heróis - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[310/381] nao_achei Símbolo do Medo Shigaraki (Boku No Hero) Basara With English
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[311/381] nao_achei Só Renegados VERSÃO METAL - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[312/381] nao_achei TRANSFORMEI O RAP DA AKATSUKI DO 7MZ EM METAL - Crowley
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[313/381] nao_achei Takaba Mente do Palhaço - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[314/381] nao_achei Te Falta Ódio - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[315/381] nao_achei Temari - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[316/381] nao_achei Tempo Livre - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[317/381] nao_achei The Moon Sonata Henrique Mendonça - Kokushibo
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[318/381] nao_achei The Walls - Chase Atlantic
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[319/381] nao_achei Tipo Ben 10 (Carnitrix) - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[320/381] nao_achei Tipo Dark (Chronoverso) - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[321/381] nao_achei Tipo Deidara 2 ≡ƒÆÑ (Naruto) Style Trap Prod. Sidney Scaccio
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[322/381] nao_achei Tipo Hakari Kinji - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[323/381] nao_achei Tipo Jiraiya 2 - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[324/381] nao_achei Tipo Kakashi 2 - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[325/381] nao_achei Tipo Kakuzu 2 ≡ƒÆ╕≡ƒñæ (Naruto) Style Trap Prod. Sidney Scac
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[326/381] nao_achei Tipo Kisame 2 - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[327/381] nao_achei Tipo Madara 2 - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[328/381] nao_achei Tipo Mash Burnedead - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[329/381] nao_achei Tipo Minato 2 - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[330/381] nao_achei Tipo Nagato - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[331/381] nao_achei Tipo Sasukezin - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[332/381] nao_achei Tipo Tobi 2 ≡ƒÄ¡ (Naruto) M├íscara Na Cara Prod. Sidney Scac
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[333/381] nao_achei Tipo Toji Fushiguro - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[334/381] nao_achei Tomie Maldição te Amar - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[335/381] nao_achei Tragédia Kaneki (Tokyo Ghoul) Enygma - Enygma
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[336/381] nao_achei Tribunal (Higuruma) - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[337/381] nao_achei Tribunal Das Almas - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[338/381] nao_achei Tsukuyomi Infinito - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[339/381] nao_achei Tua Sina Eve Feat. @ReddInTheMic - The Coffin of Andy and Le
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[340/381] nao_achei UBERS - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[341/381] nao_achei Uchiha - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[342/381] nao_achei Ultra Ego - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[343/381] nao_achei Uzumaki Espiral - Chrono Rapper
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[344/381] nao_achei VERSÃO METAL Vibe Zabuza (MHRAP) - Crowley
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[345/381] nao_achei Veneno Tão Cruel - Wendlly
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[346/381] nao_achei Venenosa - ÉoDan
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[347/381] nao_achei Vibe Hashirama - MHRAP
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[348/381] nao_achei Vilões, Ambição - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[349/381] nao_achei VÍCIO DE AMOR ft. @Chrono0 - Anny
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[350/381] nao_achei Whisky & Teias - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[351/381] nao_achei Yoriichi, Sol Da Noite - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[352/381] nao_achei Yuta Okkotsu, Puro Amor - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[353/381] nao_achei Yuta Okkotsu, Rainha Das Maldições - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[354/381] nao_achei Zeke SALVAÇÃO - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[355/381] nao_achei zero subaru sound effect coral - Return by death from re
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[356/381] nao_achei Águas Passadas (Tomioka) - Basara
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[357/381] nao_achei Último Conto - anirap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[358/381] nao_achei Último Herdeiro - Shiny sz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[359/381] nao_achei Ayanokoji (Classroom of the Elite) Abismo AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[360/381] nao_achei Bastard X Barcha (Blue Lock) Neo Egoist League PT 1 AniRap -
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[361/381] nao_achei Bastard X Manshine City (Blue Lock) Liga Neo Egoísta PT 2 An
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[362/381] nao_achei Bastard X Ubers (Blue Lock) Liga Neo Egoísta PT 3 AniRap - A
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[363/381] nao_achei Deadpool (Finge que é Jujutsu) Ado ado ado AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[364/381] nao_achei Fushiguro Toji (Jujutsu Kaisen) FAZ O PIX AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[365/381] nao_achei Gun Park (Lookism) Demônio Branco AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[366/381] nao_achei Itachi Uchiha (Naruto) Olhos Cansados AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[367/381] nao_achei Itadori Yuji (Jujutsu Kaisen) EU SOU VOCÊ AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[368/381] nao_achei Japão X Nigéria (Blue Lock) Copa do Mundo PT 1 AniRap - AniR
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[369/381] nao_achei Kaiser e Isagi (Blue Lock) Prodígios AniRap ft. Lucas A.R.T.
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[370/381] nao_achei Kidpool (Finge que é Blue Lock) Ado ado ado 2 AniRap - AniRa
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[371/381] nao_achei Lancelot (Mokushiroku no Yonkishi) GUERRA AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[372/381] nao_achei Nova Ordem (Animes) AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[373/381] nao_achei Qin Shi Huang (Shuumatsu no Valkyrie) O Primeiro Rei AniRap 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[374/381] nao_achei Sukuna (Jujutsu Kaisen) ARMAGEDOM AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[375/381] nao_achei Sun Wukong (Shuumatsu no Valkyrie - Gods' Apocalypse) Tempo 
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[376/381] nao_achei Yujiro Hanma (Baki The Grappler) Demon Back AniRap - AniRap
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[377/381] nao_achei ENGLAND - M4rkim
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[378/381] nao_achei GUERREIRO Tai Lung - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[379/381] nao_achei I M NO HERO Chihiro Rokuhira - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[380/381] nao_achei Johan Liebert MONSTRO - 7 Minutoz
-  erro HTTP 403 b'Active premium subscription required for the owner of the app. When the subscription status changes, it can take a few h'
-[381/381] nao_achei Controle Makima Doflamingo e Kenjaku AniRap ft nikmouu 7mzPe
-Pronto: 0 de 381 com link. Arquivos: spotify_links.csv e spotify_links.json
+381 músicas encontradas.
+[1/381] sem_spotify Ciclo Perfeito Henrique Mendonça - Suguru Geto
+[2/381] nao_achei   Invisível Henrique Mendonça - Fushiguro Toji
+[3/381] nao_achei   (REMIX) Style Rengoku (Demon Slayer) Pilar Da Chama TrapHits
+[4/381] sem_spotify 7.7.7 Rafão Hakari (Jujutsu Kaisen) - Rafão Music
+[5/381] sem_spotify A Canção do Sol Henrique Mendonça - Yoriichi
+[6/381] sem_spotify ADRENALINA - M4rkim
+[7/381] sem_spotify AGONIA Springtrap William Afton - 7 Minutoz
+[8/381] sem_spotify AKUMA NO MI - 7 Minutoz
+[9/381] sem_spotify ALÉM DAS MURALHAS 7 Minutoz - Armin
+[10/381] sem_spotify ASTA - 7 Minutoz
+[11/381] sem_spotify AVADA KEDAVRA - Lucas A.R.T.
+[12/381] sem_spotify Ado Ado Ado (De4dpool) - anirap
+[13/381] sem_spotify Aladdin - 7 Minutoz
+[14/381] sem_spotify Alma de Piche - Anny
+[15/381] sem_spotify Amaldiçoado a Viver (Belzebu) - anirap
+[16/381] sem_spotify Amor (Yuta Okkotsu) - anirap
+[17/381] sem_spotify Amores de Uma Demônia - LKZ na Voz
+[18/381] sem_spotify Anjo Caído ft. Lucas A.R.T - Anny
+[19/381] sem_spotify Anoitecer Cruel - Blxck
+[20/381] sem_spotify Anomalia - Enygma
+[21/381] sem_spotify Armin ALÉM DAS MURALHAS - 7 Minutoz
+[22/381] sem_spotify Asta, 5 Folhas - M4rkim
+[23/381] sem_spotify BASTARD X PXG - anirap
+[24/381] sem_spotify BERSERKER - Enygma
+[25/381] sem_spotify BLUE ft.@TakaB - Anny
+[26/381] sem_spotify Bastard München - M4rkim
+[27/381] sem_spotify Batman - 7 Minutoz
+[28/381] sem_spotify Beelzebub, Moscas - M4rkim
+[29/381] sem_spotify Ben 10, ØMNITRIX - M4rkim
+[30/381] sem_spotify Billy Bruto, Brutalmente - M4rkim
+[31/381] sem_spotify Blue Lock Cypher - ÉoDan
+[32/381] sem_spotify Brincadeira - Raphyx
+[33/381] nao_achei   CAIXÃO DE AREIA VERSÃO METAL - 7 Minutoz
+[34/381] sem_spotify CHAPÉU DE PALHA NERD HITS - Rap do Luffy
+[35/381] nao_achei   CIRCO DOS HORRORES 2 NERD HITS - Rap do Coringa, Arlequina, 
+[36/381] nao_achei   CIRCO DOS HORRORES 3 Coringa, Batman Que Ri, Buggy, Caim, Ci
+[37/381] sem_spotify CJ, San Andreas - M4rkim
+[38/381] nao_achei   COPIEI GERAL (feat. Pietro Mistic) - Stuty - Topic
+[39/381] sem_spotify CORINGA E ARLEQUINA ft. Amanda Areia e Anny - 7 Minutoz
+[40/381] sem_spotify Caminho do Poder (Vilões) - Chrono Rapper
+[41/381] sem_spotify Caminhos Opostos (Gojo e Geto) - anirap
+[42/381] sem_spotify Campeã de Sinnoh - Mistery
+[43/381] sem_spotify Campeões Caminho da Vitória - Chrono Rapper
+[44/381] sem_spotify Caos & Harmonia (Módulo) - Kaito Rapper
+[45/381] sem_spotify Capitão Pátria O QUE EU QUISER - 7 Minutoz
+[46/381] sem_spotify Castelo Infinito 2 - M4rkim
+[47/381] nao_achei   Cataclismo Official Music Video - Slow GM
+[48/381] sem_spotify Cemitério - Chrono Rapper
+[49/381] sem_spotify Chapéu De Palha - M4rkim
+[50/381] sem_spotify Chihiro Rokuhira, Espadas, Magias & Vingança - M4rkim
+[51/381] sem_spotify Church - Chase Atlantic
+[52/381] sem_spotify Cicatriz - Enygma
+[53/381] nao_achei   Cicatrizes Official Music Video - Slow GM Ft. Lucas A.R.T.
+[54/381] nao_achei   Ciclo de Devoção Novatroop Douma (Demon Slayer) - Novatroop
+[55/381] sem_spotify Consume (feat. Goon Des Garcons) - Chase Atlantic
+[56/381] sem_spotify Conto De Um Ninja Destemido - M4rkim
+[57/381] sem_spotify Coração Sujo - M4rkim
+[58/381] sem_spotify Coroado - Henrique Mendonça
+[59/381] sem_spotify Corpo Perfeito - M4rkim
+[60/381] sem_spotify Crepúsculo Henrique Mendonça - Akaza
+[61/381] sem_spotify Crocodile, Rei do Deserto - M4rkim
+[62/381] sem_spotify Cypher Sequência Liga da Justiça - Dan
+[63/381] sem_spotify DAVY D. JONES - M4rkim
+[64/381] sem_spotify DIABINHO - M4rkim
+[65/381] nao_achei   DO PARAÍSO AO INFERNO NERD HITS - Rudo Surebrec
+[66/381] nao_achei   Da Dan - Dan
+[67/381] sem_spotify Dan SEQUÊNCIA DO - ARANHA Feat. Cavalheiro
+[68/381] sem_spotify Deadpool e Wolverine BALAS E GARRAS - 7 Minutoz
+[69/381] sem_spotify Death Note - 7 Minutoz
+[70/381] sem_spotify Depois do Fim (Frieren e Himmel) - JRP
+[71/381] sem_spotify Dio Brando, Za Warudo - M4rkim
+[72/381] sem_spotify Divina Facínora - Novatroop
+[73/381] sem_spotify Doflamingo, Por Um Fio - M4rkim
+[74/381] sem_spotify Ego Superior (Vegeta) - anirap
+[75/381] sem_spotify Egoísta - M4rkim
+[76/381] sem_spotify Ekko, Tempo - M4rkim
+[77/381] sem_spotify Eletricidade (Hajime Kashimo) - anirap
+[78/381] sem_spotify Engrenagem - anirap
+[79/381] sem_spotify Eren AO SOM DO ESTRONDO - 7 Minutoz
+[80/381] sem_spotify Eren, Fim da Humanidade - M4rkim
+[81/381] sem_spotify Escolhas (Kaneki e Rize) - anirap
+[82/381] sem_spotify Escuridão Deku Dark (Boku no Hero) Kaito - Kaito
+[83/381] sem_spotify Essência do Caos Novatroop Mahito (Jujutsu Kaisen) - Novatro
+[84/381] sem_spotify Eu Sou Perfeito - anirap
+[85/381] sem_spotify Exterminador Descolado - MHRAP
+[86/381] sem_spotify Extravagante (Uzui Tengen) - Basara
+[87/381] sem_spotify Extravagante e Descolado Uzui Tengen - geek mafia
+[88/381] sem_spotify Fallen Hope - Henrique Mendonça
+[89/381] sem_spotify Feiticeiro Imortal (Hakari) - anirap
+[90/381] sem_spotify Feridas e Sangue - Enygma
+[91/381] sem_spotify Flash de Luz - Novatroop
+[92/381] sem_spotify Flow Natalino (feat. Aklipe44, LinoMC & TcheloBeats) - Lil C
+[93/381] sem_spotify Flow Natalino 2 (feat. LinoMC & PMM) - Lil Chainz
+[94/381] sem_spotify Fome de Oni (Genya) - anirap
+[95/381] sem_spotify Fracos Sem Noção - ÉoDan
+[96/381] sem_spotify Frankenstein Parte por Parte - Chrono Rapper
+[97/381] sem_spotify Frias Emoções - anirap
+[98/381] sem_spotify Friends - Chase Atlantic
+[99/381] sem_spotify Fukuma Mizushi (Sukuna) - ALBK
+[100/381] sem_spotify Funtime - Mistery
+[101/381] sem_spotify Fushiguro Toji Zero Energia - Chrono Rapper
+[102/381] sem_spotify Gangplank Rei dos Ladrões - Chrono Rapper
+[103/381] sem_spotify Garou Cósmico, Cosmic - M4rkim
+[104/381] sem_spotify Gato de Schrödinger (Chronoverso) - Chrono Rapper
+[105/381] sem_spotify Gear 5 (Luffy) - Basara
+[106/381] sem_spotify Genya, Mira Do Caçador - M4rkim
+[107/381] sem_spotify Gilgamesh, Portões Da Babilônia - M4rkim
+[108/381] sem_spotify Gosto Do Mal - Novatroop
+[109/381] sem_spotify Guerra - anirap
+[110/381] sem_spotify Guts, Berserk - M4rkim
+[111/381] sem_spotify Guts, Perdi Tudo - M4rkim
+[112/381] sem_spotify Guzma Segundo Lugar - Chrono Rapper
+[113/381] nao_achei   HOLLOW - Pedro Alvez
+[114/381] sem_spotify Hakari Cara de Sorte - Chrono Rapper
+[115/381] sem_spotify Hantengu, Lua Superior Quatro - M4rkim
+[116/381] sem_spotify Hashira do Vento - anirap
+[117/381] sem_spotify Hashiras x Kokushibou, Castelo Infinito - M4rkim
+[118/381] sem_spotify Heisenberg - 7 Minutoz
+[119/381] sem_spotify Hekireki Issen - Enygma
+[120/381] sem_spotify Hinokami Kagura - Enygma
+[121/381] sem_spotify Hipnose - Wendlly
+[122/381] sem_spotify Hisoka Bungee Gum - Chrono Rapper
+[123/381] sem_spotify IMPERADOR - M4rkim
+[124/381] nao_achei   IMPERADØR Michael Kaiser - LHz
+[125/381] sem_spotify IRREFREÁVEL - M4rkim
+[126/381] sem_spotify ITADORI - 7 Minutoz
+[127/381] sem_spotify Ichigo, Zangetsu - M4rkim
+[128/381] nao_achei   Impacto ft. @EoDanOficial , @blxckoficial & @KaitoOFC - Anny
+[129/381] sem_spotify Impostor - M4rkim
+[130/381] sem_spotify Incrível - M4rkim
+[131/381] sem_spotify Inevitável Destino - Henrique Mendonça
+[132/381] sem_spotify Inferno de Gelo - BLXCK
+[133/381] sem_spotify Inquebrável - anirap
+[134/381] sem_spotify Into It - Chase Atlantic
+[135/381] sem_spotify Inveja - anirap
+[136/381] sem_spotify Invincible ft. Lucas ART - Henrique Mendonça
+[137/381] sem_spotify Itadori & Todo, My Brother - M4rkim
+[138/381] sem_spotify Ivou - Alma Suja Andrew Graves
+[139/381] sem_spotify JAPÃO X FRANÇA - Kaito Rapper
+[140/381] sem_spotify JUDAS - 7 Minutoz
+[141/381] sem_spotify Jujutsu Cypher - ÉoDan
+[142/381] sem_spotify Kaguya - 7 Minutoz
+[143/381] sem_spotify Kaneki, FAMINTØ - M4rkim
+[144/381] sem_spotify Kaneki, Faminto - M4rkim
+[145/381] sem_spotify Katakuri, Doce Visão Do Futuro - M4rkim
+[146/381] sem_spotify Kawaki Uzumaki, Karma - M4rkim
+[147/381] sem_spotify Kenjaku, Corpo Morto - M4rkim
+[148/381] sem_spotify Krl, Cade Meu Pa - anirap
+[149/381] sem_spotify Laços de Redenção - Henrique Mendonça
+[150/381] sem_spotify Laços de Sangue - Henrique Mendonça
+[151/381] sem_spotify Laços de Sangue - Shiny sz
+[152/381] sem_spotify Laços de Vingança - Henrique Mendonça
+[153/381] sem_spotify Lenda Sayajin (Bardock) - anirap
+[154/381] sem_spotify Linhagem Profana - Novatroop
+[155/381] sem_spotify Lua Superior Três - M4rkim
+[156/381] sem_spotify Luas Superiores VS. Hashiras - Yondax
+[157/381] sem_spotify Luffy Gear 5 Joyboy - MHRAP
+[158/381] sem_spotify MADE IN HEAVEN - M4rkim
+[159/381] sem_spotify MAHITO ft. Small - 7 Minutoz
+[160/381] sem_spotify ME TORNEI UM DEUS VERSÃO METAL - 7 Minutoz
+[161/381] sem_spotify MEMÓRIAS ft. Anny - Blxck
+[162/381] sem_spotify Magia do Punho (Mash) - anirap
+[163/381] sem_spotify Mahito Transfiguração Inerte - Chrono Rapper
+[164/381] nao_achei   Mahoraga Novatroop Megumi Fushiguro (Jujutsu Kaisen) - Novat
+[165/381] sem_spotify Mahoraga - Novatroop
+[166/381] nao_achei   Maldição do Ódio (Sasuke Uchiha) 7 Minutoz x Crowley VERSÃO 
+[167/381] sem_spotify Malevolente (Sukuna) - ishida
+[168/381] sem_spotify Marineford - M4rkim
+[169/381] nao_achei   Mas Que Ironia Official Music Video - Slow GM
+[170/381] sem_spotify Medo (Fantasmático) - anirap
+[171/381] sem_spotify Melodia do Massacre - Mistery
+[172/381] sem_spotify Metavisão - M4rkim
+[173/381] sem_spotify MINHA DOR NERD HITS - Rap do Nagato
+[174/381] sem_spotify MURALHAS - 7 Minutoz
+[175/381] nao_achei   MVP (Blue Lock) Basara ft. Gabriel Rodrigues, MHRAP, Tauz an
+[176/381] sem_spotify Monarca Das Sombras - M4rkim
+[177/381] nao_achei   Monster (Naruto, Tokyo Ghoul, Bleach) Tauz Vevo - Card Tauz 
+[178/381] nao_achei   Monstro Copiador Eun Han - Dan
+[179/381] sem_spotify Morto Vivo - anirap
+[180/381] sem_spotify Musashi Miyamoto, Caminho Da Alma - M4rkim
+[181/381] sem_spotify Musashi Miyamoto, Caminho Da Morte - M4rkim
+[182/381] sem_spotify Muzan, Impronunciável - M4rkim
+[183/381] sem_spotify Mágico Assassino (Hisoka) - Enygma Rapper
+[184/381] nao_achei   Mágoas - Sinks Oficial - Topic
+[185/381] sem_spotify Máskara, Máscara - M4rkim
+[186/381] sem_spotify N Rei de Unova - Chrono Rapper
+[187/381] sem_spotify NEW GEN - M4rkim
+[188/381] sem_spotify NIDHOGG - M4rkim
+[189/381] sem_spotify NOZARASHI - M4rkim
+[190/381] sem_spotify NUNCA FOI AMOR ft. @jrp - Felícia Rock
+[191/381] sem_spotify Neji & Rock Lee - 7 Minutoz
+[192/381] nao_achei   Neko and Anipool Neko ft. 7MZ, Enygma, 99 and AniRap - Every
+[193/381] sem_spotify Nikola Tesla Conhecimento - Chrono Rapper
+[194/381] nao_achei   Nostalgia Official Music Video - Slow GM Ft. Pedro Alvez
+[195/381] sem_spotify Novo herói (Bastard x Pxg) - Kaito Rapper
+[196/381] sem_spotify Não Posso Parar - anirap
+[197/381] sem_spotify O DOBRO OU NADA - anirap
+[198/381] sem_spotify O NINJA MAIS FORTE VERSÃO METAL - 7 Minutoz
+[199/381] sem_spotify O One Piece Existe! Barba Branca (One Piece) Enygma - Enygma
+[200/381] sem_spotify O PODER DA MINHA IRA 3 Guts, Sukuna e Eren - 7 Minutoz e Ani
+[201/381] nao_achei   O PRIMEIRO HOKAGE VERSÃO METAL - 7 Minutoz
+[202/381] sem_spotify O SÉTIMO HOKAGE NERD HITS - Rap do Naruto
+[203/381] nao_achei   OLD ROAD - 7 Minutoz
+[204/381] sem_spotify OLHEM PRO CÉU NERD HITS - Rap do Omni Man
+[205/381] sem_spotify Olhos Vazios - Novatroop
+[206/381] sem_spotify Omnitrix's - M4rkim
+[207/381] nao_achei   Orgulho - Anny
+[208/381] sem_spotify Os Mais Brabos De Konoha (feat. 7 MinutoZ) - MHRAP
+[209/381] sem_spotify Overdose (Kaleb) - anirap
+[210/381] sem_spotify P.X.G - M4rkim
+[211/381] sem_spotify PAPOCO DE 40TÃO - anirap
+[212/381] sem_spotify PIRATA - 7 Minutoz
+[213/381] nao_achei   PODER DA MINHA IRA 2 (Broly, Kyuubi e Levi) 7 Minutoz x Crow
+[214/381] sem_spotify PRA TROPA DE EXPLORAÇÃO (feat. ZZZ Beats) - 7 Minutoz
+[215/381] sem_spotify PROTAGONISTAS - M4rkim
+[216/381] sem_spotify Padrinhos Magicos Conto de Fadas - Chrono Rapper
+[217/381] sem_spotify Pai da Humanidade (Adão) - Enygma Rapper
+[218/381] sem_spotify Paradise - Chase Atlantic
+[219/381] sem_spotify Parceria Formada (Noah e Kaleb) - anirap
+[220/381] sem_spotify Pecado Do Orgulho - M4rkim
+[221/381] sem_spotify Perfeição - BLXCK
+[222/381] sem_spotify Pesadelo - anirap
+[223/381] sem_spotify Pilar das Chamas - Enygma Rapper
+[224/381] sem_spotify Plano Perfeito - anirap
+[225/381] sem_spotify Presságio de Destruição - Enygma
+[226/381] sem_spotify Primitivo (Carnitrix) - anirap
+[227/381] sem_spotify Puro Amor Infinito - M4rkim
+[228/381] sem_spotify PÉROLA - Anny
+[229/381] sem_spotify Qin Shi Huang, China - M4rkim
+[230/381] sem_spotify Quinta Marcha M4rkim - Luffy
+[231/381] nao_achei   RADIOACTIVE - Lucas A.R.T.
+[232/381] sem_spotify RAGNAROK - 7 Minutoz
+[233/381] sem_spotify RANDANDAN ! Okabe - Denji
+[234/381] sem_spotify Ragnarok - M4rkim
+[235/381] sem_spotify Raios e Trovôes (Zenitsu vs Kaigaku) - Kaito Rapper
+[236/381] sem_spotify Rap Da Akatsuki Os Ninjas Mais Procurados Do Mundo (Nerd Hit
+[237/381] sem_spotify Rap Do Boruto Filho de Um Hokage (Nerd Hits) - 7 Minutoz
+[238/381] sem_spotify Rap Do L O Maior Detetive (Nerd Hits) - 7 Minutoz
+[239/381] sem_spotify Rap do Crocodile O Deserto Será Seu Cemitério (Nerd Hits) - 
+[240/381] sem_spotify Rap do Denji O Maldito Demônio da Motosserra (Nerd Hits) - 7
+[241/381] sem_spotify Rap do Doflamingo Um Rei (Nerd Hits) - 7 Minutoz
+[242/381] sem_spotify Rap do Draken Cuidado com o Dragão - 7 Minutoz
+[243/381] sem_spotify Rap do Hidan Vai Começar o Ritual (Nerd Hits) - 7 Minutoz
+[244/381] sem_spotify Rap do Itachi Essa Dor Que Causei... (NERD HITS) - 7 Minutoz
+[245/381] sem_spotify Rap do Itadori Yuji e Sukuna Receptáculo do Rei das Maldiçõe
+[246/381] sem_spotify Rap do Killua Meu Nome Começa com Kill (Nerd Hits) - 7 Minut
+[247/381] sem_spotify Rap do Kisame Uma Bijuu Sem Cauda (Nerd Hits) - 7 Minutoz
+[248/381] sem_spotify Rap do Kratos Eu Sou um Deus (NERD HITS) - 7 Minutoz
+[249/381] sem_spotify Rap do Kratos e Atreus Nós Somos Deuses (Nerd Hits) - 7 Minu
+[250/381] sem_spotify Rap do Law Cirurgião da Morte (Nerd Hits) - 7 Minutoz
+[251/381] sem_spotify Rap do Maito Gai O Ninja Mais Forte (NERD HITS) - 7 Minutoz
+[252/381] sem_spotify Rap do Mikey O Invencível (Nerd Hits) - 7 Minutoz
+[253/381] sem_spotify Rap do Minato e Naruto A Canção de Pai e Filho (Nerd Hits) -
+[254/381] sem_spotify Rap do Naruto e Kurama Nosso Adeus... (Nerd Hits) - 7 Minuto
+[255/381] sem_spotify Rap do Omni-Man Olhem pro Céu (Nerd Hits) - 7 Minutoz
+[256/381] sem_spotify Rap do Rock Lee A Força da Motivação (NERD HITS) - 7 Minutoz
+[257/381] sem_spotify Rap do Sanji Apenas um Trago (Nerd Hits) - 7 Minutoz
+[258/381] sem_spotify Rap do Sasori Manipulando Marionetes (Nerd Hits) - 7 Minutoz
+[259/381] sem_spotify Rap do Sasuke e Itachi A Canção dos Renegados (Nerd Hits) - 
+[260/381] sem_spotify REI DO SANGUE - 7 Minutoz
+[261/381] sem_spotify Rap do Sharingan Cuidado com os Meus Olhos (Nerd Hits) - 7 M
+[262/381] sem_spotify Rap do Shisui Meu Sacrifício (NERD HITS) - 7 Minutoz
+[263/381] sem_spotify Rap do Takemichi Lágrimas e Sangue (Nerd Hits) - 7 Minutoz
+[264/381] sem_spotify Rap do Tanjiro, Zenitsu e Inosuke Noite de Caça - LexClash
+[265/381] sem_spotify Rap do Zetsu Branco e Preto (Nerd Hits) - 7 Minutoz
+[266/381] sem_spotify Rap do Zoro O Maior Espadachim do Mundo (Nerd Hits) - 7 Minu
+[267/381] sem_spotify Rap do Zoro O Melhor Espadachim - Enygma Rapper
+[268/381] sem_spotify Rap dos Hokages A Vontade do Fogo (Nerd Hits) - 7 Minutoz
+[269/381] sem_spotify Rap dos Homens-Aranha Nem Todo Mundo Nasce Herói (Nerd Hits)
+[270/381] sem_spotify Rei Gelado Me sinto Frio - Chrono Rapper
+[271/381] nao_achei   Rei dos Piratas Luffy (One Piece) Enygma 98 - Enygma
+[272/381] sem_spotify Ritmo do Amor (feat. Karshow) - Wendlly
+[273/381] sem_spotify Ruína Dos Deuses - M4rkim
+[274/381] sem_spotify SATORU GOJO ft. Henrique Mendonça - 7 Minutoz
+[275/381] sem_spotify SE EU TE PEDIR - Anny
+[276/381] sem_spotify SE EU TE PEDIR PRA FICAR - LRD
+[277/381] sem_spotify SEQUÊNCIA DE SONIC Feat. MHRap & Jounin - Dan
+[278/381] nao_achei   SEQUÊNCIA DO DEADPOOL Feat. Gabriel Rodrigues - Dan
+[279/381] sem_spotify SEQUÊNCIA DO GTA - Dan
+[280/381] sem_spotify SEQUÊNCIA DO MARIO - Dan
+[281/381] sem_spotify SEQUÊNCIA DO MOTOQUEIRO FANTASMA - Dan
+[282/381] sem_spotify SLØW (Julian Loki) - Basara
+[283/381] sem_spotify SOL - BLXCK
+[284/381] sem_spotify SOU DEUS Capitão Pátria - 7 Minutoz
+[285/381] sem_spotify SUGURU GETO ft. Onni - 7 Minutoz
+[286/381] sem_spotify SUKUNA - 7 Minutoz
+[287/381] sem_spotify SWIM - Chase Atlantic
+[288/381] sem_spotify Sangue Hanma - M4rkim
+[289/381] sem_spotify Santuário - M4rkim
+[290/381] sem_spotify Santuário Malevolente - M4rkim
+[291/381] sem_spotify Satoru Gojo VS. Sukuna ÚLTIMO DUELO - 7 Minutoz
+[292/381] sem_spotify Satoru Gojo, Infinito - M4rkim
+[293/381] nao_achei   Saúdem o Rei Doflamingo (One Piece) Enygma - Enygma
+[294/381] sem_spotify Señor Pink Amor & Mentiras - Chrono Rapper
+[295/381] sem_spotify Shinjuku 1 - anirap
+[296/381] nao_achei   Simulacro Perfeito Novatroop Kenjaku (Jujutsu Kaisen) - Nova
+[297/381] nao_achei   Sinks Feat. Anny & Theuz - Mágoas
+[298/381] nao_achei   Sinks feat. Nikmouu - Noite Superior
+[299/381] sem_spotify Slow Down - Chase Atlantic
+[300/381] nao_achei   Sob o Luar Novatroop Kokushibo (Demon Slayer) - Novatroop
+[301/381] sem_spotify Sol & Lua (Kokushibo & Yoriichi) - Basara
+[302/381] nao_achei   Sombras Novatroop Sung Jin Woo (Solo Leveling) - Novatroop
+[303/381] nao_achei   Style Kokushibo Lua Superior 1 (Demon Slayer) - SecondTime
+[304/381] sem_spotify Style Kokushibo - SecondTime
+[305/381] sem_spotify Sua Partida - Novatroop
+[306/381] sem_spotify Suguru Geto Uzumaki - Chrono Rapper
+[307/381] sem_spotify Suguru Geto, Espiral - M4rkim
+[308/381] sem_spotify Suiton - 7 Minutoz
+[309/381] sem_spotify Super-Heróis - 7 Minutoz
+[310/381] nao_achei   Símbolo do Medo Shigaraki (Boku No Hero) Basara With English
+[311/381] nao_achei   Só Renegados VERSÃO METAL - 7 Minutoz
+[312/381] nao_achei   TRANSFORMEI O RAP DA AKATSUKI DO 7MZ EM METAL - Crowley
+[313/381] sem_spotify Takaba Mente do Palhaço - Chrono Rapper
+[314/381] sem_spotify Te Falta Ódio - 7 Minutoz
+[315/381] sem_spotify Temari - 7 Minutoz
+[316/381] sem_spotify Tempo Livre - anirap
+[317/381] sem_spotify The Moon Sonata Henrique Mendonça - Kokushibo
+[318/381] sem_spotify The Walls - Chase Atlantic
+[319/381] sem_spotify Tipo Ben 10 (Carnitrix) - MHRAP
+[320/381] sem_spotify Tipo Dark (Chronoverso) - Chrono Rapper
+[321/381] nao_achei   Tipo Deidara 2 ≡ƒÆÑ (Naruto) Style Trap Prod. Sidney Scaccio
+[322/381] sem_spotify Tipo Hakari Kinji - MHRAP
+[323/381] sem_spotify Tipo Jiraiya 2 - MHRAP
+[324/381] sem_spotify Tipo Kakashi 2 - MHRAP
+[325/381] nao_achei   Tipo Kakuzu 2 ≡ƒÆ╕≡ƒñæ (Naruto) Style Trap Prod. Sidney Scac
+[326/381] sem_spotify Tipo Kisame 2 - MHRAP
+[327/381] sem_spotify Tipo Madara 2 - MHRAP
+[328/381] sem_spotify Tipo Mash Burnedead - MHRAP
+[329/381] sem_spotify Tipo Minato 2 - MHRAP
+[330/381] sem_spotify Tipo Nagato - MHRAP
+[331/381] sem_spotify Tipo Sasukezin - MHRAP
+[332/381] nao_achei   Tipo Tobi 2 ≡ƒÄ¡ (Naruto) M├íscara Na Cara Prod. Sidney Scac
+[333/381] sem_spotify Tipo Toji Fushiguro - MHRAP
+[334/381] sem_spotify Tomie Maldição te Amar - Chrono Rapper
+[335/381] sem_spotify Tragédia Kaneki (Tokyo Ghoul) Enygma - Enygma
+[336/381] sem_spotify Tribunal (Higuruma) - anirap
+[337/381] sem_spotify Tribunal Das Almas - M4rkim
+[338/381] sem_spotify Tsukuyomi Infinito - 7 Minutoz
+[339/381] nao_achei   Tua Sina Eve Feat. @ReddInTheMic - The Coffin of Andy and Le
+[340/381] sem_spotify UBERS - M4rkim
+[341/381] sem_spotify Uchiha - 7 Minutoz
+[342/381] sem_spotify Ultra Ego - M4rkim
+[343/381] sem_spotify Uzumaki Espiral - Chrono Rapper
+[344/381] nao_achei   VERSÃO METAL Vibe Zabuza (MHRAP) - Crowley
+[345/381] sem_spotify Veneno Tão Cruel - Wendlly
+[346/381] sem_spotify Venenosa - ÉoDan
+[347/381] sem_spotify Vibe Hashirama - MHRAP
+[348/381] sem_spotify Vilões, Ambição - M4rkim
+[349/381] sem_spotify VÍCIO DE AMOR ft. @Chrono0 - Anny
+[350/381] sem_spotify Whisky & Teias - anirap
+[351/381] sem_spotify Yoriichi, Sol Da Noite - M4rkim
+[352/381] sem_spotify Yuta Okkotsu, Puro Amor - M4rkim
+[353/381] sem_spotify Yuta Okkotsu, Rainha Das Maldições - M4rkim
+[354/381] sem_spotify Zeke SALVAÇÃO - 7 Minutoz
+[355/381] nao_achei   zero subaru sound effect coral - Return by death from re
+[356/381] sem_spotify Águas Passadas (Tomioka) - Basara
+[357/381] sem_spotify Último Conto - anirap
+[358/381] sem_spotify Último Herdeiro - Shiny sz
+[359/381] nao_achei   Ayanokoji (Classroom of the Elite) Abismo AniRap - AniRap
+[360/381] sem_spotify Bastard X Barcha (Blue Lock) Neo Egoist League PT 1 AniRap -
+[361/381] nao_achei   Bastard X Manshine City (Blue Lock) Liga Neo Egoísta PT 2 An
+[362/381] sem_spotify Bastard X Ubers (Blue Lock) Liga Neo Egoísta PT 3 AniRap - A
+[363/381] sem_spotify Deadpool (Finge que é Jujutsu) Ado ado ado AniRap - AniRap
+[364/381] nao_achei   Fushiguro Toji (Jujutsu Kaisen) FAZ O PIX AniRap - AniRap
+[365/381] nao_achei   Gun Park (Lookism) Demônio Branco AniRap - AniRap
+[366/381] nao_achei   Itachi Uchiha (Naruto) Olhos Cansados AniRap - AniRap
+[367/381] nao_achei   Itadori Yuji (Jujutsu Kaisen) EU SOU VOCÊ AniRap - AniRap
+[368/381] nao_achei   Japão X Nigéria (Blue Lock) Copa do Mundo PT 1 AniRap - AniR
+[369/381] sem_spotify Kaiser e Isagi (Blue Lock) Prodígios AniRap ft. Lucas A.R.T.
+[370/381] sem_spotify Kidpool (Finge que é Blue Lock) Ado ado ado 2 AniRap - AniRa
+[371/381] sem_spotify Lancelot (Mokushiroku no Yonkishi) GUERRA AniRap - AniRap
+[372/381] sem_spotify Nova Ordem (Animes) AniRap - AniRap
+[373/381] nao_achei   Qin Shi Huang (Shuumatsu no Valkyrie) O Primeiro Rei AniRap 
+[374/381] sem_spotify Sukuna (Jujutsu Kaisen) ARMAGEDOM AniRap - AniRap
+[375/381] nao_achei   Sun Wukong (Shuumatsu no Valkyrie - Gods' Apocalypse) Tempo 
+[376/381] sem_spotify Yujiro Hanma (Baki The Grappler) Demon Back AniRap - AniRap
+[377/381] sem_spotify ENGLAND - M4rkim
+[378/381] sem_spotify GUERREIRO Tai Lung - 7 Minutoz
+[379/381] nao_achei   I M NO HERO Chihiro Rokuhira - 7 Minutoz
+[380/381] sem_spotify Johan Liebert MONSTRO - 7 Minutoz
+[381/381] nao_achei   Controle Makima Doflamingo e Kenjaku AniRap ft nikmouu 7mzPe
+Pronto: 0 de 381 com link do Spotify.
