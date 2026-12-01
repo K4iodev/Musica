@@ -1,383 +1,392 @@
 381 músicas encontradas.
-[1/381] sem_spotify Ciclo Perfeito Henrique Mendonça - Suguru Geto
-[2/381] nao_achei   Invisível Henrique Mendonça - Fushiguro Toji
-[3/381] nao_achei   (REMIX) Style Rengoku (Demon Slayer) Pilar Da Chama TrapHits
-[4/381] sem_spotify 7.7.7 Rafão Hakari (Jujutsu Kaisen) - Rafão Music
-[5/381] sem_spotify A Canção do Sol Henrique Mendonça - Yoriichi
-[6/381] sem_spotify ADRENALINA - M4rkim
-[7/381] sem_spotify AGONIA Springtrap William Afton - 7 Minutoz
-[8/381] sem_spotify AKUMA NO MI - 7 Minutoz
-[9/381] sem_spotify ALÉM DAS MURALHAS 7 Minutoz - Armin
-[10/381] sem_spotify ASTA - 7 Minutoz
-[11/381] sem_spotify AVADA KEDAVRA - Lucas A.R.T.
-[12/381] sem_spotify Ado Ado Ado (De4dpool) - anirap
-[13/381] sem_spotify Aladdin - 7 Minutoz
-[14/381] sem_spotify Alma de Piche - Anny
-[15/381] sem_spotify Amaldiçoado a Viver (Belzebu) - anirap
-[16/381] sem_spotify Amor (Yuta Okkotsu) - anirap
-[17/381] sem_spotify Amores de Uma Demônia - LKZ na Voz
-[18/381] sem_spotify Anjo Caído ft. Lucas A.R.T - Anny
-[19/381] sem_spotify Anoitecer Cruel - Blxck
-[20/381] sem_spotify Anomalia - Enygma
-[21/381] sem_spotify Armin ALÉM DAS MURALHAS - 7 Minutoz
-[22/381] sem_spotify Asta, 5 Folhas - M4rkim
-[23/381] sem_spotify BASTARD X PXG - anirap
-[24/381] sem_spotify BERSERKER - Enygma
-[25/381] sem_spotify BLUE ft.@TakaB - Anny
-[26/381] sem_spotify Bastard München - M4rkim
-[27/381] sem_spotify Batman - 7 Minutoz
-[28/381] sem_spotify Beelzebub, Moscas - M4rkim
-[29/381] sem_spotify Ben 10, ØMNITRIX - M4rkim
-[30/381] sem_spotify Billy Bruto, Brutalmente - M4rkim
-[31/381] sem_spotify Blue Lock Cypher - ÉoDan
-[32/381] sem_spotify Brincadeira - Raphyx
-[33/381] nao_achei   CAIXÃO DE AREIA VERSÃO METAL - 7 Minutoz
-[34/381] sem_spotify CHAPÉU DE PALHA NERD HITS - Rap do Luffy
-[35/381] nao_achei   CIRCO DOS HORRORES 2 NERD HITS - Rap do Coringa, Arlequina, 
-[36/381] nao_achei   CIRCO DOS HORRORES 3 Coringa, Batman Que Ri, Buggy, Caim, Ci
-[37/381] sem_spotify CJ, San Andreas - M4rkim
-[38/381] nao_achei   COPIEI GERAL (feat. Pietro Mistic) - Stuty - Topic
-[39/381] sem_spotify CORINGA E ARLEQUINA ft. Amanda Areia e Anny - 7 Minutoz
-[40/381] sem_spotify Caminho do Poder (Vilões) - Chrono Rapper
-[41/381] sem_spotify Caminhos Opostos (Gojo e Geto) - anirap
-[42/381] sem_spotify Campeã de Sinnoh - Mistery
-[43/381] sem_spotify Campeões Caminho da Vitória - Chrono Rapper
-[44/381] sem_spotify Caos & Harmonia (Módulo) - Kaito Rapper
-[45/381] sem_spotify Capitão Pátria O QUE EU QUISER - 7 Minutoz
-[46/381] sem_spotify Castelo Infinito 2 - M4rkim
-[47/381] nao_achei   Cataclismo Official Music Video - Slow GM
-[48/381] sem_spotify Cemitério - Chrono Rapper
-[49/381] sem_spotify Chapéu De Palha - M4rkim
-[50/381] sem_spotify Chihiro Rokuhira, Espadas, Magias & Vingança - M4rkim
-[51/381] sem_spotify Church - Chase Atlantic
-[52/381] sem_spotify Cicatriz - Enygma
-[53/381] nao_achei   Cicatrizes Official Music Video - Slow GM Ft. Lucas A.R.T.
-[54/381] nao_achei   Ciclo de Devoção Novatroop Douma (Demon Slayer) - Novatroop
-[55/381] sem_spotify Consume (feat. Goon Des Garcons) - Chase Atlantic
-[56/381] sem_spotify Conto De Um Ninja Destemido - M4rkim
-[57/381] sem_spotify Coração Sujo - M4rkim
-[58/381] sem_spotify Coroado - Henrique Mendonça
-[59/381] sem_spotify Corpo Perfeito - M4rkim
-[60/381] sem_spotify Crepúsculo Henrique Mendonça - Akaza
-[61/381] sem_spotify Crocodile, Rei do Deserto - M4rkim
-[62/381] sem_spotify Cypher Sequência Liga da Justiça - Dan
-[63/381] sem_spotify DAVY D. JONES - M4rkim
-[64/381] sem_spotify DIABINHO - M4rkim
-[65/381] nao_achei   DO PARAÍSO AO INFERNO NERD HITS - Rudo Surebrec
-[66/381] nao_achei   Da Dan - Dan
-[67/381] sem_spotify Dan SEQUÊNCIA DO - ARANHA Feat. Cavalheiro
-[68/381] sem_spotify Deadpool e Wolverine BALAS E GARRAS - 7 Minutoz
-[69/381] sem_spotify Death Note - 7 Minutoz
-[70/381] sem_spotify Depois do Fim (Frieren e Himmel) - JRP
-[71/381] sem_spotify Dio Brando, Za Warudo - M4rkim
-[72/381] sem_spotify Divina Facínora - Novatroop
-[73/381] sem_spotify Doflamingo, Por Um Fio - M4rkim
-[74/381] sem_spotify Ego Superior (Vegeta) - anirap
-[75/381] sem_spotify Egoísta - M4rkim
-[76/381] sem_spotify Ekko, Tempo - M4rkim
-[77/381] sem_spotify Eletricidade (Hajime Kashimo) - anirap
-[78/381] sem_spotify Engrenagem - anirap
-[79/381] sem_spotify Eren AO SOM DO ESTRONDO - 7 Minutoz
-[80/381] sem_spotify Eren, Fim da Humanidade - M4rkim
-[81/381] sem_spotify Escolhas (Kaneki e Rize) - anirap
-[82/381] sem_spotify Escuridão Deku Dark (Boku no Hero) Kaito - Kaito
-[83/381] sem_spotify Essência do Caos Novatroop Mahito (Jujutsu Kaisen) - Novatro
-[84/381] sem_spotify Eu Sou Perfeito - anirap
-[85/381] sem_spotify Exterminador Descolado - MHRAP
-[86/381] sem_spotify Extravagante (Uzui Tengen) - Basara
-[87/381] sem_spotify Extravagante e Descolado Uzui Tengen - geek mafia
-[88/381] sem_spotify Fallen Hope - Henrique Mendonça
-[89/381] sem_spotify Feiticeiro Imortal (Hakari) - anirap
-[90/381] sem_spotify Feridas e Sangue - Enygma
-[91/381] sem_spotify Flash de Luz - Novatroop
-[92/381] sem_spotify Flow Natalino (feat. Aklipe44, LinoMC & TcheloBeats) - Lil C
-[93/381] sem_spotify Flow Natalino 2 (feat. LinoMC & PMM) - Lil Chainz
-[94/381] sem_spotify Fome de Oni (Genya) - anirap
-[95/381] sem_spotify Fracos Sem Noção - ÉoDan
-[96/381] sem_spotify Frankenstein Parte por Parte - Chrono Rapper
-[97/381] sem_spotify Frias Emoções - anirap
-[98/381] sem_spotify Friends - Chase Atlantic
-[99/381] sem_spotify Fukuma Mizushi (Sukuna) - ALBK
-[100/381] sem_spotify Funtime - Mistery
-[101/381] sem_spotify Fushiguro Toji Zero Energia - Chrono Rapper
-[102/381] sem_spotify Gangplank Rei dos Ladrões - Chrono Rapper
-[103/381] sem_spotify Garou Cósmico, Cosmic - M4rkim
-[104/381] sem_spotify Gato de Schrödinger (Chronoverso) - Chrono Rapper
-[105/381] sem_spotify Gear 5 (Luffy) - Basara
-[106/381] sem_spotify Genya, Mira Do Caçador - M4rkim
-[107/381] sem_spotify Gilgamesh, Portões Da Babilônia - M4rkim
-[108/381] sem_spotify Gosto Do Mal - Novatroop
-[109/381] sem_spotify Guerra - anirap
-[110/381] sem_spotify Guts, Berserk - M4rkim
-[111/381] sem_spotify Guts, Perdi Tudo - M4rkim
-[112/381] sem_spotify Guzma Segundo Lugar - Chrono Rapper
-[113/381] nao_achei   HOLLOW - Pedro Alvez
-[114/381] sem_spotify Hakari Cara de Sorte - Chrono Rapper
-[115/381] sem_spotify Hantengu, Lua Superior Quatro - M4rkim
-[116/381] sem_spotify Hashira do Vento - anirap
-[117/381] sem_spotify Hashiras x Kokushibou, Castelo Infinito - M4rkim
-[118/381] sem_spotify Heisenberg - 7 Minutoz
-[119/381] sem_spotify Hekireki Issen - Enygma
-[120/381] sem_spotify Hinokami Kagura - Enygma
-[121/381] sem_spotify Hipnose - Wendlly
-[122/381] sem_spotify Hisoka Bungee Gum - Chrono Rapper
-[123/381] sem_spotify IMPERADOR - M4rkim
-[124/381] nao_achei   IMPERADØR Michael Kaiser - LHz
-[125/381] sem_spotify IRREFREÁVEL - M4rkim
-[126/381] sem_spotify ITADORI - 7 Minutoz
-[127/381] sem_spotify Ichigo, Zangetsu - M4rkim
-[128/381] nao_achei   Impacto ft. @EoDanOficial , @blxckoficial & @KaitoOFC - Anny
-[129/381] sem_spotify Impostor - M4rkim
-[130/381] sem_spotify Incrível - M4rkim
-[131/381] sem_spotify Inevitável Destino - Henrique Mendonça
-[132/381] sem_spotify Inferno de Gelo - BLXCK
-[133/381] sem_spotify Inquebrável - anirap
-[134/381] sem_spotify Into It - Chase Atlantic
-[135/381] sem_spotify Inveja - anirap
-[136/381] sem_spotify Invincible ft. Lucas ART - Henrique Mendonça
-[137/381] sem_spotify Itadori & Todo, My Brother - M4rkim
-[138/381] sem_spotify Ivou - Alma Suja Andrew Graves
-[139/381] sem_spotify JAPÃO X FRANÇA - Kaito Rapper
-[140/381] sem_spotify JUDAS - 7 Minutoz
-[141/381] sem_spotify Jujutsu Cypher - ÉoDan
-[142/381] sem_spotify Kaguya - 7 Minutoz
-[143/381] sem_spotify Kaneki, FAMINTØ - M4rkim
-[144/381] sem_spotify Kaneki, Faminto - M4rkim
-[145/381] sem_spotify Katakuri, Doce Visão Do Futuro - M4rkim
-[146/381] sem_spotify Kawaki Uzumaki, Karma - M4rkim
-[147/381] sem_spotify Kenjaku, Corpo Morto - M4rkim
-[148/381] sem_spotify Krl, Cade Meu Pa - anirap
-[149/381] sem_spotify Laços de Redenção - Henrique Mendonça
-[150/381] sem_spotify Laços de Sangue - Henrique Mendonça
-[151/381] sem_spotify Laços de Sangue - Shiny sz
-[152/381] sem_spotify Laços de Vingança - Henrique Mendonça
-[153/381] sem_spotify Lenda Sayajin (Bardock) - anirap
-[154/381] sem_spotify Linhagem Profana - Novatroop
-[155/381] sem_spotify Lua Superior Três - M4rkim
-[156/381] sem_spotify Luas Superiores VS. Hashiras - Yondax
-[157/381] sem_spotify Luffy Gear 5 Joyboy - MHRAP
-[158/381] sem_spotify MADE IN HEAVEN - M4rkim
-[159/381] sem_spotify MAHITO ft. Small - 7 Minutoz
-[160/381] sem_spotify ME TORNEI UM DEUS VERSÃO METAL - 7 Minutoz
-[161/381] sem_spotify MEMÓRIAS ft. Anny - Blxck
-[162/381] sem_spotify Magia do Punho (Mash) - anirap
-[163/381] sem_spotify Mahito Transfiguração Inerte - Chrono Rapper
-[164/381] nao_achei   Mahoraga Novatroop Megumi Fushiguro (Jujutsu Kaisen) - Novat
-[165/381] sem_spotify Mahoraga - Novatroop
-[166/381] nao_achei   Maldição do Ódio (Sasuke Uchiha) 7 Minutoz x Crowley VERSÃO 
-[167/381] sem_spotify Malevolente (Sukuna) - ishida
-[168/381] sem_spotify Marineford - M4rkim
-[169/381] nao_achei   Mas Que Ironia Official Music Video - Slow GM
-[170/381] sem_spotify Medo (Fantasmático) - anirap
-[171/381] sem_spotify Melodia do Massacre - Mistery
-[172/381] sem_spotify Metavisão - M4rkim
-[173/381] sem_spotify MINHA DOR NERD HITS - Rap do Nagato
-[174/381] sem_spotify MURALHAS - 7 Minutoz
-[175/381] nao_achei   MVP (Blue Lock) Basara ft. Gabriel Rodrigues, MHRAP, Tauz an
-[176/381] sem_spotify Monarca Das Sombras - M4rkim
-[177/381] nao_achei   Monster (Naruto, Tokyo Ghoul, Bleach) Tauz Vevo - Card Tauz 
-[178/381] nao_achei   Monstro Copiador Eun Han - Dan
-[179/381] sem_spotify Morto Vivo - anirap
-[180/381] sem_spotify Musashi Miyamoto, Caminho Da Alma - M4rkim
-[181/381] sem_spotify Musashi Miyamoto, Caminho Da Morte - M4rkim
-[182/381] sem_spotify Muzan, Impronunciável - M4rkim
-[183/381] sem_spotify Mágico Assassino (Hisoka) - Enygma Rapper
-[184/381] nao_achei   Mágoas - Sinks Oficial - Topic
-[185/381] sem_spotify Máskara, Máscara - M4rkim
-[186/381] sem_spotify N Rei de Unova - Chrono Rapper
-[187/381] sem_spotify NEW GEN - M4rkim
-[188/381] sem_spotify NIDHOGG - M4rkim
-[189/381] sem_spotify NOZARASHI - M4rkim
-[190/381] sem_spotify NUNCA FOI AMOR ft. @jrp - Felícia Rock
-[191/381] sem_spotify Neji & Rock Lee - 7 Minutoz
-[192/381] nao_achei   Neko and Anipool Neko ft. 7MZ, Enygma, 99 and AniRap - Every
-[193/381] sem_spotify Nikola Tesla Conhecimento - Chrono Rapper
-[194/381] nao_achei   Nostalgia Official Music Video - Slow GM Ft. Pedro Alvez
-[195/381] sem_spotify Novo herói (Bastard x Pxg) - Kaito Rapper
-[196/381] sem_spotify Não Posso Parar - anirap
-[197/381] sem_spotify O DOBRO OU NADA - anirap
-[198/381] sem_spotify O NINJA MAIS FORTE VERSÃO METAL - 7 Minutoz
-[199/381] sem_spotify O One Piece Existe! Barba Branca (One Piece) Enygma - Enygma
-[200/381] sem_spotify O PODER DA MINHA IRA 3 Guts, Sukuna e Eren - 7 Minutoz e Ani
-[201/381] nao_achei   O PRIMEIRO HOKAGE VERSÃO METAL - 7 Minutoz
-[202/381] sem_spotify O SÉTIMO HOKAGE NERD HITS - Rap do Naruto
-[203/381] nao_achei   OLD ROAD - 7 Minutoz
-[204/381] sem_spotify OLHEM PRO CÉU NERD HITS - Rap do Omni Man
-[205/381] sem_spotify Olhos Vazios - Novatroop
-[206/381] sem_spotify Omnitrix's - M4rkim
-[207/381] nao_achei   Orgulho - Anny
-[208/381] sem_spotify Os Mais Brabos De Konoha (feat. 7 MinutoZ) - MHRAP
-[209/381] sem_spotify Overdose (Kaleb) - anirap
-[210/381] sem_spotify P.X.G - M4rkim
-[211/381] sem_spotify PAPOCO DE 40TÃO - anirap
-[212/381] sem_spotify PIRATA - 7 Minutoz
-[213/381] nao_achei   PODER DA MINHA IRA 2 (Broly, Kyuubi e Levi) 7 Minutoz x Crow
-[214/381] sem_spotify PRA TROPA DE EXPLORAÇÃO (feat. ZZZ Beats) - 7 Minutoz
-[215/381] sem_spotify PROTAGONISTAS - M4rkim
-[216/381] sem_spotify Padrinhos Magicos Conto de Fadas - Chrono Rapper
-[217/381] sem_spotify Pai da Humanidade (Adão) - Enygma Rapper
-[218/381] sem_spotify Paradise - Chase Atlantic
-[219/381] sem_spotify Parceria Formada (Noah e Kaleb) - anirap
-[220/381] sem_spotify Pecado Do Orgulho - M4rkim
-[221/381] sem_spotify Perfeição - BLXCK
-[222/381] sem_spotify Pesadelo - anirap
-[223/381] sem_spotify Pilar das Chamas - Enygma Rapper
-[224/381] sem_spotify Plano Perfeito - anirap
-[225/381] sem_spotify Presságio de Destruição - Enygma
-[226/381] sem_spotify Primitivo (Carnitrix) - anirap
-[227/381] sem_spotify Puro Amor Infinito - M4rkim
-[228/381] sem_spotify PÉROLA - Anny
-[229/381] sem_spotify Qin Shi Huang, China - M4rkim
-[230/381] sem_spotify Quinta Marcha M4rkim - Luffy
-[231/381] nao_achei   RADIOACTIVE - Lucas A.R.T.
-[232/381] sem_spotify RAGNAROK - 7 Minutoz
-[233/381] sem_spotify RANDANDAN ! Okabe - Denji
-[234/381] sem_spotify Ragnarok - M4rkim
-[235/381] sem_spotify Raios e Trovôes (Zenitsu vs Kaigaku) - Kaito Rapper
-[236/381] sem_spotify Rap Da Akatsuki Os Ninjas Mais Procurados Do Mundo (Nerd Hit
-[237/381] sem_spotify Rap Do Boruto Filho de Um Hokage (Nerd Hits) - 7 Minutoz
-[238/381] sem_spotify Rap Do L O Maior Detetive (Nerd Hits) - 7 Minutoz
-[239/381] sem_spotify Rap do Crocodile O Deserto Será Seu Cemitério (Nerd Hits) - 
-[240/381] sem_spotify Rap do Denji O Maldito Demônio da Motosserra (Nerd Hits) - 7
-[241/381] sem_spotify Rap do Doflamingo Um Rei (Nerd Hits) - 7 Minutoz
-[242/381] sem_spotify Rap do Draken Cuidado com o Dragão - 7 Minutoz
-[243/381] sem_spotify Rap do Hidan Vai Começar o Ritual (Nerd Hits) - 7 Minutoz
-[244/381] sem_spotify Rap do Itachi Essa Dor Que Causei... (NERD HITS) - 7 Minutoz
-[245/381] sem_spotify Rap do Itadori Yuji e Sukuna Receptáculo do Rei das Maldiçõe
-[246/381] sem_spotify Rap do Killua Meu Nome Começa com Kill (Nerd Hits) - 7 Minut
-[247/381] sem_spotify Rap do Kisame Uma Bijuu Sem Cauda (Nerd Hits) - 7 Minutoz
-[248/381] sem_spotify Rap do Kratos Eu Sou um Deus (NERD HITS) - 7 Minutoz
-[249/381] sem_spotify Rap do Kratos e Atreus Nós Somos Deuses (Nerd Hits) - 7 Minu
-[250/381] sem_spotify Rap do Law Cirurgião da Morte (Nerd Hits) - 7 Minutoz
-[251/381] sem_spotify Rap do Maito Gai O Ninja Mais Forte (NERD HITS) - 7 Minutoz
-[252/381] sem_spotify Rap do Mikey O Invencível (Nerd Hits) - 7 Minutoz
-[253/381] sem_spotify Rap do Minato e Naruto A Canção de Pai e Filho (Nerd Hits) -
-[254/381] sem_spotify Rap do Naruto e Kurama Nosso Adeus... (Nerd Hits) - 7 Minuto
-[255/381] sem_spotify Rap do Omni-Man Olhem pro Céu (Nerd Hits) - 7 Minutoz
-[256/381] sem_spotify Rap do Rock Lee A Força da Motivação (NERD HITS) - 7 Minutoz
-[257/381] sem_spotify Rap do Sanji Apenas um Trago (Nerd Hits) - 7 Minutoz
-[258/381] sem_spotify Rap do Sasori Manipulando Marionetes (Nerd Hits) - 7 Minutoz
-[259/381] sem_spotify Rap do Sasuke e Itachi A Canção dos Renegados (Nerd Hits) - 
-[260/381] sem_spotify REI DO SANGUE - 7 Minutoz
-[261/381] sem_spotify Rap do Sharingan Cuidado com os Meus Olhos (Nerd Hits) - 7 M
-[262/381] sem_spotify Rap do Shisui Meu Sacrifício (NERD HITS) - 7 Minutoz
-[263/381] sem_spotify Rap do Takemichi Lágrimas e Sangue (Nerd Hits) - 7 Minutoz
-[264/381] sem_spotify Rap do Tanjiro, Zenitsu e Inosuke Noite de Caça - LexClash
-[265/381] sem_spotify Rap do Zetsu Branco e Preto (Nerd Hits) - 7 Minutoz
-[266/381] sem_spotify Rap do Zoro O Maior Espadachim do Mundo (Nerd Hits) - 7 Minu
-[267/381] sem_spotify Rap do Zoro O Melhor Espadachim - Enygma Rapper
-[268/381] sem_spotify Rap dos Hokages A Vontade do Fogo (Nerd Hits) - 7 Minutoz
-[269/381] sem_spotify Rap dos Homens-Aranha Nem Todo Mundo Nasce Herói (Nerd Hits)
-[270/381] sem_spotify Rei Gelado Me sinto Frio - Chrono Rapper
-[271/381] nao_achei   Rei dos Piratas Luffy (One Piece) Enygma 98 - Enygma
-[272/381] sem_spotify Ritmo do Amor (feat. Karshow) - Wendlly
-[273/381] sem_spotify Ruína Dos Deuses - M4rkim
-[274/381] sem_spotify SATORU GOJO ft. Henrique Mendonça - 7 Minutoz
-[275/381] sem_spotify SE EU TE PEDIR - Anny
-[276/381] sem_spotify SE EU TE PEDIR PRA FICAR - LRD
-[277/381] sem_spotify SEQUÊNCIA DE SONIC Feat. MHRap & Jounin - Dan
-[278/381] nao_achei   SEQUÊNCIA DO DEADPOOL Feat. Gabriel Rodrigues - Dan
-[279/381] sem_spotify SEQUÊNCIA DO GTA - Dan
-[280/381] sem_spotify SEQUÊNCIA DO MARIO - Dan
-[281/381] sem_spotify SEQUÊNCIA DO MOTOQUEIRO FANTASMA - Dan
-[282/381] sem_spotify SLØW (Julian Loki) - Basara
-[283/381] sem_spotify SOL - BLXCK
-[284/381] sem_spotify SOU DEUS Capitão Pátria - 7 Minutoz
-[285/381] sem_spotify SUGURU GETO ft. Onni - 7 Minutoz
-[286/381] sem_spotify SUKUNA - 7 Minutoz
-[287/381] sem_spotify SWIM - Chase Atlantic
-[288/381] sem_spotify Sangue Hanma - M4rkim
-[289/381] sem_spotify Santuário - M4rkim
-[290/381] sem_spotify Santuário Malevolente - M4rkim
-[291/381] sem_spotify Satoru Gojo VS. Sukuna ÚLTIMO DUELO - 7 Minutoz
-[292/381] sem_spotify Satoru Gojo, Infinito - M4rkim
-[293/381] nao_achei   Saúdem o Rei Doflamingo (One Piece) Enygma - Enygma
-[294/381] sem_spotify Señor Pink Amor & Mentiras - Chrono Rapper
-[295/381] sem_spotify Shinjuku 1 - anirap
-[296/381] nao_achei   Simulacro Perfeito Novatroop Kenjaku (Jujutsu Kaisen) - Nova
-[297/381] nao_achei   Sinks Feat. Anny & Theuz - Mágoas
-[298/381] nao_achei   Sinks feat. Nikmouu - Noite Superior
-[299/381] sem_spotify Slow Down - Chase Atlantic
-[300/381] nao_achei   Sob o Luar Novatroop Kokushibo (Demon Slayer) - Novatroop
-[301/381] sem_spotify Sol & Lua (Kokushibo & Yoriichi) - Basara
-[302/381] nao_achei   Sombras Novatroop Sung Jin Woo (Solo Leveling) - Novatroop
-[303/381] nao_achei   Style Kokushibo Lua Superior 1 (Demon Slayer) - SecondTime
-[304/381] sem_spotify Style Kokushibo - SecondTime
-[305/381] sem_spotify Sua Partida - Novatroop
-[306/381] sem_spotify Suguru Geto Uzumaki - Chrono Rapper
-[307/381] sem_spotify Suguru Geto, Espiral - M4rkim
-[308/381] sem_spotify Suiton - 7 Minutoz
-[309/381] sem_spotify Super-Heróis - 7 Minutoz
-[310/381] nao_achei   Símbolo do Medo Shigaraki (Boku No Hero) Basara With English
-[311/381] nao_achei   Só Renegados VERSÃO METAL - 7 Minutoz
-[312/381] nao_achei   TRANSFORMEI O RAP DA AKATSUKI DO 7MZ EM METAL - Crowley
-[313/381] sem_spotify Takaba Mente do Palhaço - Chrono Rapper
-[314/381] sem_spotify Te Falta Ódio - 7 Minutoz
-[315/381] sem_spotify Temari - 7 Minutoz
-[316/381] sem_spotify Tempo Livre - anirap
-[317/381] sem_spotify The Moon Sonata Henrique Mendonça - Kokushibo
-[318/381] sem_spotify The Walls - Chase Atlantic
-[319/381] sem_spotify Tipo Ben 10 (Carnitrix) - MHRAP
-[320/381] sem_spotify Tipo Dark (Chronoverso) - Chrono Rapper
-[321/381] nao_achei   Tipo Deidara 2 ≡ƒÆÑ (Naruto) Style Trap Prod. Sidney Scaccio
-[322/381] sem_spotify Tipo Hakari Kinji - MHRAP
-[323/381] sem_spotify Tipo Jiraiya 2 - MHRAP
-[324/381] sem_spotify Tipo Kakashi 2 - MHRAP
-[325/381] nao_achei   Tipo Kakuzu 2 ≡ƒÆ╕≡ƒñæ (Naruto) Style Trap Prod. Sidney Scac
-[326/381] sem_spotify Tipo Kisame 2 - MHRAP
-[327/381] sem_spotify Tipo Madara 2 - MHRAP
-[328/381] sem_spotify Tipo Mash Burnedead - MHRAP
-[329/381] sem_spotify Tipo Minato 2 - MHRAP
-[330/381] sem_spotify Tipo Nagato - MHRAP
-[331/381] sem_spotify Tipo Sasukezin - MHRAP
-[332/381] nao_achei   Tipo Tobi 2 ≡ƒÄ¡ (Naruto) M├íscara Na Cara Prod. Sidney Scac
-[333/381] sem_spotify Tipo Toji Fushiguro - MHRAP
-[334/381] sem_spotify Tomie Maldição te Amar - Chrono Rapper
-[335/381] sem_spotify Tragédia Kaneki (Tokyo Ghoul) Enygma - Enygma
-[336/381] sem_spotify Tribunal (Higuruma) - anirap
-[337/381] sem_spotify Tribunal Das Almas - M4rkim
-[338/381] sem_spotify Tsukuyomi Infinito - 7 Minutoz
-[339/381] nao_achei   Tua Sina Eve Feat. @ReddInTheMic - The Coffin of Andy and Le
-[340/381] sem_spotify UBERS - M4rkim
-[341/381] sem_spotify Uchiha - 7 Minutoz
-[342/381] sem_spotify Ultra Ego - M4rkim
-[343/381] sem_spotify Uzumaki Espiral - Chrono Rapper
-[344/381] nao_achei   VERSÃO METAL Vibe Zabuza (MHRAP) - Crowley
-[345/381] sem_spotify Veneno Tão Cruel - Wendlly
-[346/381] sem_spotify Venenosa - ÉoDan
-[347/381] sem_spotify Vibe Hashirama - MHRAP
-[348/381] sem_spotify Vilões, Ambição - M4rkim
-[349/381] sem_spotify VÍCIO DE AMOR ft. @Chrono0 - Anny
-[350/381] sem_spotify Whisky & Teias - anirap
-[351/381] sem_spotify Yoriichi, Sol Da Noite - M4rkim
-[352/381] sem_spotify Yuta Okkotsu, Puro Amor - M4rkim
-[353/381] sem_spotify Yuta Okkotsu, Rainha Das Maldições - M4rkim
-[354/381] sem_spotify Zeke SALVAÇÃO - 7 Minutoz
-[355/381] nao_achei   zero subaru sound effect coral - Return by death from re
-[356/381] sem_spotify Águas Passadas (Tomioka) - Basara
-[357/381] sem_spotify Último Conto - anirap
-[358/381] sem_spotify Último Herdeiro - Shiny sz
-[359/381] nao_achei   Ayanokoji (Classroom of the Elite) Abismo AniRap - AniRap
-[360/381] sem_spotify Bastard X Barcha (Blue Lock) Neo Egoist League PT 1 AniRap -
-[361/381] nao_achei   Bastard X Manshine City (Blue Lock) Liga Neo Egoísta PT 2 An
-[362/381] sem_spotify Bastard X Ubers (Blue Lock) Liga Neo Egoísta PT 3 AniRap - A
-[363/381] sem_spotify Deadpool (Finge que é Jujutsu) Ado ado ado AniRap - AniRap
-[364/381] nao_achei   Fushiguro Toji (Jujutsu Kaisen) FAZ O PIX AniRap - AniRap
-[365/381] nao_achei   Gun Park (Lookism) Demônio Branco AniRap - AniRap
-[366/381] nao_achei   Itachi Uchiha (Naruto) Olhos Cansados AniRap - AniRap
-[367/381] nao_achei   Itadori Yuji (Jujutsu Kaisen) EU SOU VOCÊ AniRap - AniRap
-[368/381] nao_achei   Japão X Nigéria (Blue Lock) Copa do Mundo PT 1 AniRap - AniR
-[369/381] sem_spotify Kaiser e Isagi (Blue Lock) Prodígios AniRap ft. Lucas A.R.T.
-[370/381] sem_spotify Kidpool (Finge que é Blue Lock) Ado ado ado 2 AniRap - AniRa
-[371/381] sem_spotify Lancelot (Mokushiroku no Yonkishi) GUERRA AniRap - AniRap
-[372/381] sem_spotify Nova Ordem (Animes) AniRap - AniRap
-[373/381] nao_achei   Qin Shi Huang (Shuumatsu no Valkyrie) O Primeiro Rei AniRap 
-[374/381] sem_spotify Sukuna (Jujutsu Kaisen) ARMAGEDOM AniRap - AniRap
-[375/381] nao_achei   Sun Wukong (Shuumatsu no Valkyrie - Gods' Apocalypse) Tempo 
-[376/381] sem_spotify Yujiro Hanma (Baki The Grappler) Demon Back AniRap - AniRap
-[377/381] sem_spotify ENGLAND - M4rkim
-[378/381] sem_spotify GUERREIRO Tai Lung - 7 Minutoz
-[379/381] nao_achei   I M NO HERO Chihiro Rokuhira - 7 Minutoz
-[380/381] sem_spotify Johan Liebert MONSTRO - 7 Minutoz
-[381/381] nao_achei   Controle Makima Doflamingo e Kenjaku AniRap ft nikmouu 7mzPe
-Pronto: 0 de 381 com link do Spotify.
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[1/381] so_deezer            Ciclo Perfeito Henrique Mendonça - Suguru Geto
+[2/381] nao_achei_no_deezer  Invisível Henrique Mendonça - Fushiguro Toji
+[3/381] nao_achei_no_deezer  (REMIX) Style Rengoku (Demon Slayer) Pilar Da Chama Tra
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[4/381] so_deezer            7.7.7 Rafão Hakari (Jujutsu Kaisen) - Rafão Music
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[5/381] so_deezer            A Canção do Sol Henrique Mendonça - Yoriichi
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[6/381] so_deezer            ADRENALINA - M4rkim
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[7/381] so_deezer            AGONIA Springtrap William Afton - 7 Minutoz
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[8/381] so_deezer            AKUMA NO MI - 7 Minutoz
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+[9/381] so_deezer            ALÉM DAS MURALHAS 7 Minutoz - Armin
+  sem link do Spotify: api=401 pagina=200 {"statusCode":401,"code":"PUBLIC_API_ACCESS_DEPRECATED"}
+  O Odesli não está respondendo com links. Seguindo só com o Deezer.
+[10/381] so_deezer            ASTA - 7 Minutoz
+[11/381] so_deezer            AVADA KEDAVRA - Lucas A.R.T.
+[12/381] so_deezer            Ado Ado Ado (De4dpool) - anirap
+[13/381] so_deezer            Aladdin - 7 Minutoz
+[14/381] so_deezer            Alma de Piche - Anny
+[15/381] so_deezer            Amaldiçoado a Viver (Belzebu) - anirap
+[16/381] so_deezer            Amor (Yuta Okkotsu) - anirap
+[17/381] so_deezer            Amores de Uma Demônia - LKZ na Voz
+[18/381] so_deezer            Anjo Caído ft. Lucas A.R.T - Anny
+[19/381] so_deezer            Anoitecer Cruel - Blxck
+[20/381] so_deezer            Anomalia - Enygma
+[21/381] so_deezer            Armin ALÉM DAS MURALHAS - 7 Minutoz
+[22/381] so_deezer            Asta, 5 Folhas - M4rkim
+[23/381] so_deezer            BASTARD X PXG - anirap
+[24/381] so_deezer            BERSERKER - Enygma
+[25/381] so_deezer            BLUE ft.@TakaB - Anny
+[26/381] so_deezer            Bastard München - M4rkim
+[27/381] so_deezer            Batman - 7 Minutoz
+[28/381] so_deezer            Beelzebub, Moscas - M4rkim
+[29/381] so_deezer            Ben 10, ØMNITRIX - M4rkim
+[30/381] so_deezer            Billy Bruto, Brutalmente - M4rkim
+[31/381] so_deezer            Blue Lock Cypher - ÉoDan
+[32/381] so_deezer            Brincadeira - Raphyx
+[33/381] nao_achei_no_deezer  CAIXÃO DE AREIA VERSÃO METAL - 7 Minutoz
+[34/381] so_deezer            CHAPÉU DE PALHA NERD HITS - Rap do Luffy
+[35/381] nao_achei_no_deezer  CIRCO DOS HORRORES 2 NERD HITS - Rap do Coringa, Arlequ
+[36/381] nao_achei_no_deezer  CIRCO DOS HORRORES 3 Coringa, Batman Que Ri, Buggy, Cai
+[37/381] so_deezer            CJ, San Andreas - M4rkim
+[38/381] nao_achei_no_deezer  COPIEI GERAL (feat. Pietro Mistic) - Stuty - Topic
+[39/381] so_deezer            CORINGA E ARLEQUINA ft. Amanda Areia e Anny - 7 Minutoz
+[40/381] so_deezer            Caminho do Poder (Vilões) - Chrono Rapper
+[41/381] so_deezer            Caminhos Opostos (Gojo e Geto) - anirap
+[42/381] so_deezer            Campeã de Sinnoh - Mistery
+[43/381] so_deezer            Campeões Caminho da Vitória - Chrono Rapper
+[44/381] so_deezer            Caos & Harmonia (Módulo) - Kaito Rapper
+[45/381] so_deezer            Capitão Pátria O QUE EU QUISER - 7 Minutoz
+[46/381] so_deezer            Castelo Infinito 2 - M4rkim
+[47/381] nao_achei_no_deezer  Cataclismo Official Music Video - Slow GM
+[48/381] so_deezer            Cemitério - Chrono Rapper
+[49/381] so_deezer            Chapéu De Palha - M4rkim
+[50/381] so_deezer            Chihiro Rokuhira, Espadas, Magias & Vingança - M4rkim
+[51/381] so_deezer            Church - Chase Atlantic
+[52/381] so_deezer            Cicatriz - Enygma
+[53/381] nao_achei_no_deezer  Cicatrizes Official Music Video - Slow GM Ft. Lucas A.R
+[54/381] nao_achei_no_deezer  Ciclo de Devoção Novatroop Douma (Demon Slayer) - Novat
+[55/381] so_deezer            Consume (feat. Goon Des Garcons) - Chase Atlantic
+[56/381] so_deezer            Conto De Um Ninja Destemido - M4rkim
+[57/381] so_deezer            Coração Sujo - M4rkim
+[58/381] so_deezer            Coroado - Henrique Mendonça
+[59/381] so_deezer            Corpo Perfeito - M4rkim
+[60/381] so_deezer            Crepúsculo Henrique Mendonça - Akaza
+[61/381] so_deezer            Crocodile, Rei do Deserto - M4rkim
+[62/381] so_deezer            Cypher Sequência Liga da Justiça - Dan
+[63/381] so_deezer            DAVY D. JONES - M4rkim
+[64/381] so_deezer            DIABINHO - M4rkim
+[65/381] nao_achei_no_deezer  DO PARAÍSO AO INFERNO NERD HITS - Rudo Surebrec
+[66/381] nao_achei_no_deezer  Da Dan - Dan
+[67/381] so_deezer            Dan SEQUÊNCIA DO - ARANHA Feat. Cavalheiro
+[68/381] so_deezer            Deadpool e Wolverine BALAS E GARRAS - 7 Minutoz
+[69/381] so_deezer            Death Note - 7 Minutoz
+[70/381] so_deezer            Depois do Fim (Frieren e Himmel) - JRP
+[71/381] so_deezer            Dio Brando, Za Warudo - M4rkim
+[72/381] so_deezer            Divina Facínora - Novatroop
+[73/381] so_deezer            Doflamingo, Por Um Fio - M4rkim
+[74/381] so_deezer            Ego Superior (Vegeta) - anirap
+[75/381] so_deezer            Egoísta - M4rkim
+[76/381] so_deezer            Ekko, Tempo - M4rkim
+[77/381] so_deezer            Eletricidade (Hajime Kashimo) - anirap
+[78/381] so_deezer            Engrenagem - anirap
+[79/381] so_deezer            Eren AO SOM DO ESTRONDO - 7 Minutoz
+[80/381] so_deezer            Eren, Fim da Humanidade - M4rkim
+[81/381] so_deezer            Escolhas (Kaneki e Rize) - anirap
+[82/381] so_deezer            Escuridão Deku Dark (Boku no Hero) Kaito - Kaito
+[83/381] so_deezer            Essência do Caos Novatroop Mahito (Jujutsu Kaisen) - No
+[84/381] so_deezer            Eu Sou Perfeito - anirap
+[85/381] so_deezer            Exterminador Descolado - MHRAP
+[86/381] so_deezer            Extravagante (Uzui Tengen) - Basara
+[87/381] so_deezer            Extravagante e Descolado Uzui Tengen - geek mafia
+[88/381] so_deezer            Fallen Hope - Henrique Mendonça
+[89/381] so_deezer            Feiticeiro Imortal (Hakari) - anirap
+[90/381] so_deezer            Feridas e Sangue - Enygma
+[91/381] so_deezer            Flash de Luz - Novatroop
+[92/381] so_deezer            Flow Natalino (feat. Aklipe44, LinoMC & TcheloBeats) - 
+[93/381] so_deezer            Flow Natalino 2 (feat. LinoMC & PMM) - Lil Chainz
+[94/381] so_deezer            Fome de Oni (Genya) - anirap
+[95/381] so_deezer            Fracos Sem Noção - ÉoDan
+[96/381] so_deezer            Frankenstein Parte por Parte - Chrono Rapper
+[97/381] so_deezer            Frias Emoções - anirap
+[98/381] so_deezer            Friends - Chase Atlantic
+[99/381] so_deezer            Fukuma Mizushi (Sukuna) - ALBK
+[100/381] so_deezer            Funtime - Mistery
+[101/381] so_deezer            Fushiguro Toji Zero Energia - Chrono Rapper
+[102/381] so_deezer            Gangplank Rei dos Ladrões - Chrono Rapper
+[103/381] so_deezer            Garou Cósmico, Cosmic - M4rkim
+[104/381] so_deezer            Gato de Schrödinger (Chronoverso) - Chrono Rapper
+[105/381] so_deezer            Gear 5 (Luffy) - Basara
+[106/381] so_deezer            Genya, Mira Do Caçador - M4rkim
+[107/381] so_deezer            Gilgamesh, Portões Da Babilônia - M4rkim
+[108/381] so_deezer            Gosto Do Mal - Novatroop
+[109/381] so_deezer            Guerra - anirap
+[110/381] so_deezer            Guts, Berserk - M4rkim
+[111/381] so_deezer            Guts, Perdi Tudo - M4rkim
+[112/381] so_deezer            Guzma Segundo Lugar - Chrono Rapper
+[113/381] nao_achei_no_deezer  HOLLOW - Pedro Alvez
+[114/381] so_deezer            Hakari Cara de Sorte - Chrono Rapper
+[115/381] so_deezer            Hantengu, Lua Superior Quatro - M4rkim
+[116/381] so_deezer            Hashira do Vento - anirap
+[117/381] so_deezer            Hashiras x Kokushibou, Castelo Infinito - M4rkim
+[118/381] so_deezer            Heisenberg - 7 Minutoz
+[119/381] so_deezer            Hekireki Issen - Enygma
+[120/381] so_deezer            Hinokami Kagura - Enygma
+[121/381] so_deezer            Hipnose - Wendlly
+[122/381] so_deezer            Hisoka Bungee Gum - Chrono Rapper
+[123/381] so_deezer            IMPERADOR - M4rkim
+[124/381] nao_achei_no_deezer  IMPERADØR Michael Kaiser - LHz
+[125/381] so_deezer            IRREFREÁVEL - M4rkim
+[126/381] so_deezer            ITADORI - 7 Minutoz
+[127/381] so_deezer            Ichigo, Zangetsu - M4rkim
+[128/381] nao_achei_no_deezer  Impacto ft. @EoDanOficial , @blxckoficial & @KaitoOFC -
+[129/381] so_deezer            Impostor - M4rkim
+[130/381] so_deezer            Incrível - M4rkim
+[131/381] so_deezer            Inevitável Destino - Henrique Mendonça
+[132/381] so_deezer            Inferno de Gelo - BLXCK
+[133/381] so_deezer            Inquebrável - anirap
+[134/381] so_deezer            Into It - Chase Atlantic
+[135/381] so_deezer            Inveja - anirap
+[136/381] so_deezer            Invincible ft. Lucas ART - Henrique Mendonça
+[137/381] so_deezer            Itadori & Todo, My Brother - M4rkim
+[138/381] so_deezer            Ivou - Alma Suja Andrew Graves
+[139/381] so_deezer            JAPÃO X FRANÇA - Kaito Rapper
+[140/381] so_deezer            JUDAS - 7 Minutoz
+[141/381] so_deezer            Jujutsu Cypher - ÉoDan
+[142/381] so_deezer            Kaguya - 7 Minutoz
+[143/381] so_deezer            Kaneki, FAMINTØ - M4rkim
+[144/381] so_deezer            Kaneki, Faminto - M4rkim
+[145/381] so_deezer            Katakuri, Doce Visão Do Futuro - M4rkim
+[146/381] so_deezer            Kawaki Uzumaki, Karma - M4rkim
+[147/381] so_deezer            Kenjaku, Corpo Morto - M4rkim
+[148/381] so_deezer            Krl, Cade Meu Pa - anirap
+[149/381] so_deezer            Laços de Redenção - Henrique Mendonça
+[150/381] so_deezer            Laços de Sangue - Henrique Mendonça
+[151/381] so_deezer            Laços de Sangue - Shiny sz
+[152/381] so_deezer            Laços de Vingança - Henrique Mendonça
+[153/381] so_deezer            Lenda Sayajin (Bardock) - anirap
+[154/381] so_deezer            Linhagem Profana - Novatroop
+[155/381] so_deezer            Lua Superior Três - M4rkim
+[156/381] so_deezer            Luas Superiores VS. Hashiras - Yondax
+[157/381] so_deezer            Luffy Gear 5 Joyboy - MHRAP
+[158/381] so_deezer            MADE IN HEAVEN - M4rkim
+[159/381] so_deezer            MAHITO ft. Small - 7 Minutoz
+[160/381] so_deezer            ME TORNEI UM DEUS VERSÃO METAL - 7 Minutoz
+[161/381] so_deezer            MEMÓRIAS ft. Anny - Blxck
+[162/381] so_deezer            Magia do Punho (Mash) - anirap
+[163/381] so_deezer            Mahito Transfiguração Inerte - Chrono Rapper
+[164/381] nao_achei_no_deezer  Mahoraga Novatroop Megumi Fushiguro (Jujutsu Kaisen) - 
+[165/381] so_deezer            Mahoraga - Novatroop
+[166/381] nao_achei_no_deezer  Maldição do Ódio (Sasuke Uchiha) 7 Minutoz x Crowley VE
+[167/381] so_deezer            Malevolente (Sukuna) - ishida
+[168/381] so_deezer            Marineford - M4rkim
+[169/381] nao_achei_no_deezer  Mas Que Ironia Official Music Video - Slow GM
+[170/381] so_deezer            Medo (Fantasmático) - anirap
+[171/381] so_deezer            Melodia do Massacre - Mistery
+[172/381] so_deezer            Metavisão - M4rkim
+[173/381] so_deezer            MINHA DOR NERD HITS - Rap do Nagato
+[174/381] so_deezer            MURALHAS - 7 Minutoz
+[175/381] nao_achei_no_deezer  MVP (Blue Lock) Basara ft. Gabriel Rodrigues, MHRAP, Ta
+[176/381] so_deezer            Monarca Das Sombras - M4rkim
+[177/381] nao_achei_no_deezer  Monster (Naruto, Tokyo Ghoul, Bleach) Tauz Vevo - Card 
+[178/381] nao_achei_no_deezer  Monstro Copiador Eun Han - Dan
+[179/381] so_deezer            Morto Vivo - anirap
+[180/381] so_deezer            Musashi Miyamoto, Caminho Da Alma - M4rkim
+[181/381] so_deezer            Musashi Miyamoto, Caminho Da Morte - M4rkim
+[182/381] so_deezer            Muzan, Impronunciável - M4rkim
+[183/381] so_deezer            Mágico Assassino (Hisoka) - Enygma Rapper
+[184/381] nao_achei_no_deezer  Mágoas - Sinks Oficial - Topic
+[185/381] so_deezer            Máskara, Máscara - M4rkim
+[186/381] so_deezer            N Rei de Unova - Chrono Rapper
+[187/381] so_deezer            NEW GEN - M4rkim
+[188/381] so_deezer            NIDHOGG - M4rkim
+[189/381] so_deezer            NOZARASHI - M4rkim
+[190/381] so_deezer            NUNCA FOI AMOR ft. @jrp - Felícia Rock
+[191/381] so_deezer            Neji & Rock Lee - 7 Minutoz
+[192/381] nao_achei_no_deezer  Neko and Anipool Neko ft. 7MZ, Enygma, 99 and AniRap - 
+[193/381] so_deezer            Nikola Tesla Conhecimento - Chrono Rapper
+[194/381] nao_achei_no_deezer  Nostalgia Official Music Video - Slow GM Ft. Pedro Alve
+[195/381] so_deezer            Novo herói (Bastard x Pxg) - Kaito Rapper
+[196/381] so_deezer            Não Posso Parar - anirap
+[197/381] so_deezer            O DOBRO OU NADA - anirap
+[198/381] so_deezer            O NINJA MAIS FORTE VERSÃO METAL - 7 Minutoz
+[199/381] so_deezer            O One Piece Existe! Barba Branca (One Piece) Enygma - E
+[200/381] so_deezer            O PODER DA MINHA IRA 3 Guts, Sukuna e Eren - 7 Minutoz 
+[201/381] nao_achei_no_deezer  O PRIMEIRO HOKAGE VERSÃO METAL - 7 Minutoz
+[202/381] so_deezer            O SÉTIMO HOKAGE NERD HITS - Rap do Naruto
+[203/381] nao_achei_no_deezer  OLD ROAD - 7 Minutoz
+[204/381] so_deezer            OLHEM PRO CÉU NERD HITS - Rap do Omni Man
+[205/381] so_deezer            Olhos Vazios - Novatroop
+[206/381] so_deezer            Omnitrix's - M4rkim
+[207/381] nao_achei_no_deezer  Orgulho - Anny
+[208/381] so_deezer            Os Mais Brabos De Konoha (feat. 7 MinutoZ) - MHRAP
+[209/381] so_deezer            Overdose (Kaleb) - anirap
+[210/381] so_deezer            P.X.G - M4rkim
+[211/381] so_deezer            PAPOCO DE 40TÃO - anirap
+[212/381] so_deezer            PIRATA - 7 Minutoz
+[213/381] nao_achei_no_deezer  PODER DA MINHA IRA 2 (Broly, Kyuubi e Levi) 7 Minutoz x
+[214/381] so_deezer            PRA TROPA DE EXPLORAÇÃO (feat. ZZZ Beats) - 7 Minutoz
+[215/381] so_deezer            PROTAGONISTAS - M4rkim
+[216/381] so_deezer            Padrinhos Magicos Conto de Fadas - Chrono Rapper
+[217/381] so_deezer            Pai da Humanidade (Adão) - Enygma Rapper
+[218/381] so_deezer            Paradise - Chase Atlantic
+[219/381] so_deezer            Parceria Formada (Noah e Kaleb) - anirap
+[220/381] so_deezer            Pecado Do Orgulho - M4rkim
+[221/381] so_deezer            Perfeição - BLXCK
+[222/381] so_deezer            Pesadelo - anirap
+[223/381] so_deezer            Pilar das Chamas - Enygma Rapper
+[224/381] so_deezer            Plano Perfeito - anirap
+[225/381] so_deezer            Presságio de Destruição - Enygma
+[226/381] so_deezer            Primitivo (Carnitrix) - anirap
+[227/381] so_deezer            Puro Amor Infinito - M4rkim
+[228/381] so_deezer            PÉROLA - Anny
+[229/381] so_deezer            Qin Shi Huang, China - M4rkim
+[230/381] so_deezer            Quinta Marcha M4rkim - Luffy
+[231/381] nao_achei_no_deezer  RADIOACTIVE - Lucas A.R.T.
+[232/381] so_deezer            RAGNAROK - 7 Minutoz
+[233/381] so_deezer            RANDANDAN ! Okabe - Denji
+[234/381] so_deezer            Ragnarok - M4rkim
+[235/381] so_deezer            Raios e Trovôes (Zenitsu vs Kaigaku) - Kaito Rapper
+[236/381] so_deezer            Rap Da Akatsuki Os Ninjas Mais Procurados Do Mundo (Ner
+[237/381] so_deezer            Rap Do Boruto Filho de Um Hokage (Nerd Hits) - 7 Minuto
+[238/381] so_deezer            Rap Do L O Maior Detetive (Nerd Hits) - 7 Minutoz
+[239/381] so_deezer            Rap do Crocodile O Deserto Será Seu Cemitério (Nerd Hit
+[240/381] so_deezer            Rap do Denji O Maldito Demônio da Motosserra (Nerd Hits
+[241/381] so_deezer            Rap do Doflamingo Um Rei (Nerd Hits) - 7 Minutoz
+[242/381] so_deezer            Rap do Draken Cuidado com o Dragão - 7 Minutoz
+[243/381] so_deezer            Rap do Hidan Vai Começar o Ritual (Nerd Hits) - 7 Minut
+[244/381] so_deezer            Rap do Itachi Essa Dor Que Causei... (NERD HITS) - 7 Mi
+[245/381] so_deezer            Rap do Itadori Yuji e Sukuna Receptáculo do Rei das Mal
+[246/381] so_deezer            Rap do Killua Meu Nome Começa com Kill (Nerd Hits) - 7 
+[247/381] so_deezer            Rap do Kisame Uma Bijuu Sem Cauda (Nerd Hits) - 7 Minut
+[248/381] so_deezer            Rap do Kratos Eu Sou um Deus (NERD HITS) - 7 Minutoz
+[249/381] so_deezer            Rap do Kratos e Atreus Nós Somos Deuses (Nerd Hits) - 7
+[250/381] so_deezer            Rap do Law Cirurgião da Morte (Nerd Hits) - 7 Minutoz
+[251/381] so_deezer            Rap do Maito Gai O Ninja Mais Forte (NERD HITS) - 7 Min
+[252/381] so_deezer            Rap do Mikey O Invencível (Nerd Hits) - 7 Minutoz
+[253/381] so_deezer            Rap do Minato e Naruto A Canção de Pai e Filho (Nerd Hi
+[254/381] so_deezer            Rap do Naruto e Kurama Nosso Adeus... (Nerd Hits) - 7 M
+[255/381] so_deezer            Rap do Omni-Man Olhem pro Céu (Nerd Hits) - 7 Minutoz
+[256/381] so_deezer            Rap do Rock Lee A Força da Motivação (NERD HITS) - 7 Mi
+[257/381] so_deezer            Rap do Sanji Apenas um Trago (Nerd Hits) - 7 Minutoz
+[258/381] so_deezer            Rap do Sasori Manipulando Marionetes (Nerd Hits) - 7 Mi
+[259/381] so_deezer            Rap do Sasuke e Itachi A Canção dos Renegados (Nerd Hit
+[260/381] so_deezer            REI DO SANGUE - 7 Minutoz
+[261/381] so_deezer            Rap do Sharingan Cuidado com os Meus Olhos (Nerd Hits) 
+[262/381] so_deezer            Rap do Shisui Meu Sacrifício (NERD HITS) - 7 Minutoz
+[263/381] so_deezer            Rap do Takemichi Lágrimas e Sangue (Nerd Hits) - 7 Minu
+[264/381] so_deezer            Rap do Tanjiro, Zenitsu e Inosuke Noite de Caça - LexCl
+[265/381] so_deezer            Rap do Zetsu Branco e Preto (Nerd Hits) - 7 Minutoz
+[266/381] so_deezer            Rap do Zoro O Maior Espadachim do Mundo (Nerd Hits) - 7
+[267/381] so_deezer            Rap do Zoro O Melhor Espadachim - Enygma Rapper
+[268/381] so_deezer            Rap dos Hokages A Vontade do Fogo (Nerd Hits) - 7 Minut
+[269/381] so_deezer            Rap dos Homens-Aranha Nem Todo Mundo Nasce Herói (Nerd 
+[270/381] so_deezer            Rei Gelado Me sinto Frio - Chrono Rapper
+[271/381] nao_achei_no_deezer  Rei dos Piratas Luffy (One Piece) Enygma 98 - Enygma
+[272/381] so_deezer            Ritmo do Amor (feat. Karshow) - Wendlly
+[273/381] so_deezer            Ruína Dos Deuses - M4rkim
+[274/381] so_deezer            SATORU GOJO ft. Henrique Mendonça - 7 Minutoz
+[275/381] so_deezer            SE EU TE PEDIR - Anny
+[276/381] so_deezer            SE EU TE PEDIR PRA FICAR - LRD
+[277/381] so_deezer            SEQUÊNCIA DE SONIC Feat. MHRap & Jounin - Dan
+[278/381] nao_achei_no_deezer  SEQUÊNCIA DO DEADPOOL Feat. Gabriel Rodrigues - Dan
+[279/381] so_deezer            SEQUÊNCIA DO GTA - Dan
+[280/381] so_deezer            SEQUÊNCIA DO MARIO - Dan
+[281/381] so_deezer            SEQUÊNCIA DO MOTOQUEIRO FANTASMA - Dan
+[282/381] so_deezer            SLØW (Julian Loki) - Basara
+[283/381] so_deezer            SOL - BLXCK
+[284/381] so_deezer            SOU DEUS Capitão Pátria - 7 Minutoz
+[285/381] so_deezer            SUGURU GETO ft. Onni - 7 Minutoz
+[286/381] so_deezer            SUKUNA - 7 Minutoz
+[287/381] so_deezer            SWIM - Chase Atlantic
+[288/381] so_deezer            Sangue Hanma - M4rkim
+[289/381] so_deezer            Santuário - M4rkim
+[290/381] so_deezer            Santuário Malevolente - M4rkim
+[291/381] so_deezer            Satoru Gojo VS. Sukuna ÚLTIMO DUELO - 7 Minutoz
+[292/381] so_deezer            Satoru Gojo, Infinito - M4rkim
+[293/381] nao_achei_no_deezer  Saúdem o Rei Doflamingo (One Piece) Enygma - Enygma
+[294/381] so_deezer            Señor Pink Amor & Mentiras - Chrono Rapper
+[295/381] so_deezer            Shinjuku 1 - anirap
+[296/381] nao_achei_no_deezer  Simulacro Perfeito Novatroop Kenjaku (Jujutsu Kaisen) -
+[297/381] nao_achei_no_deezer  Sinks Feat. Anny & Theuz - Mágoas
+[298/381] nao_achei_no_deezer  Sinks feat. Nikmouu - Noite Superior
+[299/381] so_deezer            Slow Down - Chase Atlantic
+[300/381] nao_achei_no_deezer  Sob o Luar Novatroop Kokushibo (Demon Slayer) - Novatro
+[301/381] so_deezer            Sol & Lua (Kokushibo & Yoriichi) - Basara
+[302/381] nao_achei_no_deezer  Sombras Novatroop Sung Jin Woo (Solo Leveling) - Novatr
+[303/381] nao_achei_no_deezer  Style Kokushibo Lua Superior 1 (Demon Slayer) - SecondT
+[304/381] so_deezer            Style Kokushibo - SecondTime
+[305/381] so_deezer            Sua Partida - Novatroop
+[306/381] so_deezer            Suguru Geto Uzumaki - Chrono Rapper
+[307/381] so_deezer            Suguru Geto, Espiral - M4rkim
+[308/381] so_deezer            Suiton - 7 Minutoz
+[309/381] so_deezer            Super-Heróis - 7 Minutoz
+[310/381] nao_achei_no_deezer  Símbolo do Medo Shigaraki (Boku No Hero) Basara With En
+[311/381] nao_achei_no_deezer  Só Renegados VERSÃO METAL - 7 Minutoz
+[312/381] nao_achei_no_deezer  TRANSFORMEI O RAP DA AKATSUKI DO 7MZ EM METAL - Crowley
+[313/381] so_deezer            Takaba Mente do Palhaço - Chrono Rapper
+[314/381] so_deezer            Te Falta Ódio - 7 Minutoz
+[315/381] so_deezer            Temari - 7 Minutoz
+[316/381] so_deezer            Tempo Livre - anirap
+[317/381] so_deezer            The Moon Sonata Henrique Mendonça - Kokushibo
+[318/381] so_deezer            The Walls - Chase Atlantic
+[319/381] so_deezer            Tipo Ben 10 (Carnitrix) - MHRAP
+[320/381] so_deezer            Tipo Dark (Chronoverso) - Chrono Rapper
+[321/381] nao_achei_no_deezer  Tipo Deidara 2 ≡ƒÆÑ (Naruto) Style Trap Prod. Sidney Sc
+[322/381] so_deezer            Tipo Hakari Kinji - MHRAP
+[323/381] so_deezer            Tipo Jiraiya 2 - MHRAP
+[324/381] so_deezer            Tipo Kakashi 2 - MHRAP
+[325/381] nao_achei_no_deezer  Tipo Kakuzu 2 ≡ƒÆ╕≡ƒñæ (Naruto) Style Trap Prod. Sidney
+[326/381] so_deezer            Tipo Kisame 2 - MHRAP
+[327/381] so_deezer            Tipo Madara 2 - MHRAP
+[328/381] so_deezer            Tipo Mash Burnedead - MHRAP
+[329/381] so_deezer            Tipo Minato 2 - MHRAP
+[330/381] so_deezer            Tipo Nagato - MHRAP
+[331/381] so_deezer            Tipo Sasukezin - MHRAP
+[332/381] nao_achei_no_deezer  Tipo Tobi 2 ≡ƒÄ¡ (Naruto) M├íscara Na Cara Prod. Sidney
+[333/381] so_deezer            Tipo Toji Fushiguro - MHRAP
+[334/381] so_deezer            Tomie Maldição te Amar - Chrono Rapper
+[335/381] so_deezer            Tragédia Kaneki (Tokyo Ghoul) Enygma - Enygma
+[336/381] so_deezer            Tribunal (Higuruma) - anirap
+[337/381] so_deezer            Tribunal Das Almas - M4rkim
+[338/381] so_deezer            Tsukuyomi Infinito - 7 Minutoz
+[339/381] nao_achei_no_deezer  Tua Sina Eve Feat. @ReddInTheMic - The Coffin of Andy a
+[340/381] so_deezer            UBERS - M4rkim
+[341/381] so_deezer            Uchiha - 7 Minutoz
+[342/381] so_deezer            Ultra Ego - M4rkim
+[343/381] so_deezer            Uzumaki Espiral - Chrono Rapper
+[344/381] nao_achei_no_deezer  VERSÃO METAL Vibe Zabuza (MHRAP) - Crowley
+[345/381] so_deezer            Veneno Tão Cruel - Wendlly
+[346/381] so_deezer            Venenosa - ÉoDan
+[347/381] so_deezer            Vibe Hashirama - MHRAP
+[348/381] so_deezer            Vilões, Ambição - M4rkim
+[349/381] so_deezer            VÍCIO DE AMOR ft. @Chrono0 - Anny
+[350/381] so_deezer            Whisky & Teias - anirap
+[351/381] so_deezer            Yoriichi, Sol Da Noite - M4rkim
+[352/381] so_deezer            Yuta Okkotsu, Puro Amor - M4rkim
+[353/381] so_deezer            Yuta Okkotsu, Rainha Das Maldições - M4rkim
+[354/381] so_deezer            Zeke SALVAÇÃO - 7 Minutoz
+[355/381] nao_achei_no_deezer  zero subaru sound effect coral - Return by death from r
+[356/381] so_deezer            Águas Passadas (Tomioka) - Basara
+[357/381] so_deezer            Último Conto - anirap
+[358/381] so_deezer            Último Herdeiro - Shiny sz
+[359/381] nao_achei_no_deezer  Ayanokoji (Classroom of the Elite) Abismo AniRap - AniR
+[360/381] so_deezer            Bastard X Barcha (Blue Lock) Neo Egoist League PT 1 Ani
+[361/381] nao_achei_no_deezer  Bastard X Manshine City (Blue Lock) Liga Neo Egoísta PT
+[362/381] so_deezer            Bastard X Ubers (Blue Lock) Liga Neo Egoísta PT 3 AniRa
+[363/381] so_deezer            Deadpool (Finge que é Jujutsu) Ado ado ado AniRap - Ani
+[364/381] nao_achei_no_deezer  Fushiguro Toji (Jujutsu Kaisen) FAZ O PIX AniRap - AniR
+[365/381] nao_achei_no_deezer  Gun Park (Lookism) Demônio Branco AniRap - AniRap
+[366/381] nao_achei_no_deezer  Itachi Uchiha (Naruto) Olhos Cansados AniRap - AniRap
+[367/381] nao_achei_no_deezer  Itadori Yuji (Jujutsu Kaisen) EU SOU VOCÊ AniRap - AniR
+[368/381] nao_achei_no_deezer  Japão X Nigéria (Blue Lock) Copa do Mundo PT 1 AniRap -
+[369/381] so_deezer            Kaiser e Isagi (Blue Lock) Prodígios AniRap ft. Lucas A
+[370/381] so_deezer            Kidpool (Finge que é Blue Lock) Ado ado ado 2 AniRap - 
+[371/381] so_deezer            Lancelot (Mokushiroku no Yonkishi) GUERRA AniRap - AniR
+[372/381] so_deezer            Nova Ordem (Animes) AniRap - AniRap
+[373/381] nao_achei_no_deezer  Qin Shi Huang (Shuumatsu no Valkyrie) O Primeiro Rei An
+[374/381] so_deezer            Sukuna (Jujutsu Kaisen) ARMAGEDOM AniRap - AniRap
+[375/381] nao_achei_no_deezer  Sun Wukong (Shuumatsu no Valkyrie - Gods' Apocalypse) T
+[376/381] so_deezer            Yujiro Hanma (Baki The Grappler) Demon Back AniRap - An
+[377/381] so_deezer            ENGLAND - M4rkim
+[378/381] so_deezer            GUERREIRO Tai Lung - 7 Minutoz
+[379/381] nao_achei_no_deezer  I M NO HERO Chihiro Rokuhira - 7 Minutoz
+[380/381] so_deezer            Johan Liebert MONSTRO - 7 Minutoz
+[381/381] nao_achei_no_deezer  Controle Makima Doflamingo e Kenjaku AniRap ft nikmouu 
+Pronto: 0 de 381 com link do Spotify; 324 com link do Deezer.
